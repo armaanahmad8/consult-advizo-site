@@ -7,6 +7,7 @@
   const PAGES = [
     { href:'/',            label:'Home' },
     { href:'/services/',   label:'Services' },
+    { href:'/capital/',    label:'Capital' },
     { href:'/industries/', label:'Industries' },
     { href:'/about/',      label:'About' },
     { href:'/insights/',   label:'Insights' },
@@ -107,6 +108,7 @@
               <li><a href="/services/#strategy-office">Strategy Office</a></li>
               <li><a href="/services/#transformation">Transformation Programs</a></li>
               <li><a href="/services/#ai">AI &amp; Digital Implementation</a></li>
+              <li><a href="/capital/">Advizo Capital — Exit advisory</a></li>
             </ul>
           </div>
           <div class="foot-col">
