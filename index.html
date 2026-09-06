@@ -3,9 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Advizo Capital — Exit & Transaction Advisory for Owner-Led Businesses</title>
-<meta name="description" content="Exit readiness and transaction advisory for owner-led businesses across India, the GCC and the US. We prepare the business, then run the process through to close.">
+<title>Consult Advizo — Big 4-grade growth & AI consulting</title>
+<meta name="description" content="Big 4-grade growth and AI consulting for companies the Big 4 can't afford to serve — strategy, transformation and AI across India, the GCC and USA.">
 <link rel="stylesheet" href="/advizo.css">
+<style>
+/* Scroll-in animations (keyframes — immune to the elements' own transition:background) */
+@keyframes caRight { from { opacity:0; transform:translateX(-48px); } to { opacity:1; transform:translateX(0); } }
+@keyframes caDown  { from { opacity:0; transform:translateY(-26px); } to { opacity:1; transform:translateY(0); } }
+.ca-ready .ca-anim { opacity:0; }
+.ca-anim.ca-right.ca-play { animation: caRight .55s cubic-bezier(.22,.61,.36,1) both; }
+.ca-anim.ca-down.ca-play  { animation: caDown .58s cubic-bezier(.22,.61,.36,1) both; }
+@media (prefers-reduced-motion: reduce){ .ca-ready .ca-anim{ opacity:1; } .ca-anim.ca-play{ animation:none; } }
+</style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BK64XNJ0NB"></script>
 <script>
@@ -14,260 +23,303 @@
   gtag('js', new Date());
   gtag('config', 'G-BK64XNJ0NB');
 </script>
-<link rel="canonical" href="https://consultadvizo.com/capital/">
+<link rel="canonical" href="https://consultadvizo.com/">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Consult Advizo">
-<meta property="og:title" content="Advizo Capital — Exit & Transaction Advisory">
-<meta property="og:description" content="We prepare owner-led businesses for sale, then run the process to close. Exit readiness and transaction advisory across India, the GCC and the US.">
-<meta property="og:url" content="https://consultadvizo.com/capital/">
+<meta property="og:title" content="Consult Advizo — Big 4-grade growth & AI consulting">
+<meta property="og:description" content="Big 4-grade growth and AI consulting for companies the Big 4 can't afford to serve — strategy, transformation and AI across India, the GCC and USA.">
+<meta property="og:url" content="https://consultadvizo.com/">
 <meta property="og:image" content="https://consultadvizo.com/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Advizo Capital — Exit & Transaction Advisory">
-<meta name="twitter:description" content="We prepare owner-led businesses for sale, then run the process to close. Exit readiness and transaction advisory across India, the GCC and the US.">
+<meta name="twitter:title" content="Consult Advizo — Big 4-grade growth & AI consulting">
+<meta name="twitter:description" content="Big 4-grade growth and AI consulting for companies the Big 4 can't afford to serve — strategy, transformation and AI across India, the GCC and USA.">
 <meta name="twitter:image" content="https://consultadvizo.com/assets/og-image.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Consult Advizo","description":"Big 4-grade growth and AI consulting for companies the Big 4 can't afford to serve. Strategy, transformation and AI implementation across India, the GCC and the USA.","url":"https://consultadvizo.com/","logo":"https://consultadvizo.com/assets/advizo-logo.png","image":"https://consultadvizo.com/assets/og-image.jpg","email":"business@consultadvizo.com","telephone":"+91-91100-96281","priceRange":"$$$","address":{"@type":"PostalAddress","streetAddress":"Malviya Nagar","addressLocality":"New Delhi","postalCode":"110017","addressCountry":"IN"},"areaServed":["India","GCC","United States"],"sameAs":["https://www.linkedin.com/company/consult-advizo/"]}
+</script>
 </head>
 <body>
 
-<!-- ADVIZO CAPITAL — brand-integrated body (scoped under .adv-cap) -->
-<style>
-.adv-cap{
-  --ac-ink:    var(--ink);
-  --ac-soft:   var(--ink-soft);
-  --ac-accent: var(--green);
-  --ac-mark:   var(--gold);
-  --ac-rule:   var(--line);
-  --ac-panel:  var(--paper-2);
-
-  --ac-measure:60ch;
-  color:var(--ac-ink);
-  line-height:1.65;
-  font-family:var(--sans);
-}
-.adv-cap *{box-sizing:border-box}
-.adv-cap h1,.adv-cap h2,.adv-cap h3,.adv-cap .ac-quote{font-family:var(--serif);font-weight:400}
-
-.adv-cap .ac-wrap{max-width:74rem;margin-inline:auto;padding-inline:clamp(1.25rem,5vw,3.5rem)}
-.adv-cap .ac-col{max-width:var(--ac-measure)}
-
-/* midway section rhythm — clear, not cavernous */
-.adv-cap section{padding-block:clamp(40px,5vw,68px);border-top:1px solid var(--ac-rule)}
-.adv-cap .ac-alt{background:var(--ac-panel)}
-
-.adv-cap h1{font-size:clamp(2rem,1.2rem + 3.4vw,3.6rem);line-height:1.06;letter-spacing:-.018em;max-width:20ch;margin:0}
-.adv-cap h2{font-size:clamp(1.5rem,1.1rem + 1.6vw,2.3rem);line-height:1.1;letter-spacing:-.012em;margin:.35rem 0 0}
-.adv-cap h3{font-size:clamp(1.1rem,1rem + 0.4vw,1.32rem);line-height:1.2;letter-spacing:-.01em;font-weight:500;margin:0}
-.adv-cap p{margin:0 0 .95em}
-.adv-cap .ac-eyebrow{margin-bottom:.15rem}
-
-/* hero */
-.adv-cap .ac-hero{padding-block:clamp(44px,6vw,78px) clamp(30px,4vw,48px)}
-.adv-cap .ac-hero em{font-style:italic;font-family:var(--serif)}
-.adv-cap .ac-hero .serif-it{color:var(--green-500)}
-.adv-cap .ac-sub{margin-top:1.5rem;max-width:52ch;font-size:1.1rem;color:var(--ac-soft)}
-.adv-cap .ac-sub strong{color:var(--ac-ink);font-weight:600}
-.adv-cap .ac-note{display:block;margin-top:.8rem;font-size:.86rem;color:var(--ac-soft)}
-.adv-cap .ac-lede{font-size:1.1rem;max-width:56ch;color:var(--ac-soft);margin-top:.85rem}
-.adv-cap .ac-cta-wrap{margin-top:1.6rem}
-
-/* findings */
-.adv-cap .ac-find{list-style:none;margin:1.7rem 0 0;padding:0;max-width:64ch}
-.adv-cap .ac-find li{padding:.95rem 0 .95rem 2.1rem;border-bottom:1px solid var(--ac-rule);position:relative}
-.adv-cap .ac-find li:first-child{border-top:1px solid var(--ac-rule)}
-.adv-cap .ac-find li::before{content:"";position:absolute;left:0;top:1.5rem;width:.7rem;height:1px;background:var(--ac-mark)}
-.adv-cap .ac-find b{font-weight:600;display:block;color:var(--ac-ink);margin-bottom:.12rem}
-.adv-cap .ac-find span{color:var(--ac-soft);font-size:.95rem}
-
-/* phases */
-.adv-cap .ac-phases{display:grid;gap:1px;background:var(--ac-rule);margin-top:1.8rem;grid-template-columns:1fr;border:1px solid var(--ac-rule)}
-@media(min-width:820px){.adv-cap .ac-phases{grid-template-columns:1fr 1fr}}
-.adv-cap .ac-phase{background:var(--paper);padding:clamp(1.4rem,2.5vw,2rem)}
-.adv-cap .ac-tag{font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ac-mark);font-weight:600;display:block;margin-bottom:.65rem}
-.adv-cap .ac-phase h3{margin-bottom:.7rem}
-.adv-cap .ac-phase ul{margin:1rem 0 0;padding-left:1.1rem;font-size:.95rem;color:var(--ac-soft)}
-.adv-cap .ac-phase li{margin-bottom:.45rem}
-.adv-cap .ac-fee{margin-top:1.3rem;padding-top:.95rem;border-top:1px solid var(--ac-rule);font-size:.9rem;font-weight:600;color:var(--ac-ink)}
-
-/* operator band */
-.adv-cap .ac-band{background:var(--green);border-top:none}
-.adv-cap .ac-band h2,.adv-cap .ac-band .ac-quote{color:#fff}
-.adv-cap .ac-band p{color:#bcd2c6;max-width:58ch}
-.adv-cap .ac-quote{font-size:clamp(1.4rem,1rem + 1.7vw,2rem);line-height:1.25;max-width:24ch;margin:.35rem 0 1.2rem}
-.adv-cap .ac-band .ac-quote em{font-style:italic;color:var(--gold-soft)}
-
-/* fit */
-.adv-cap .ac-fit{display:grid;gap:2rem;margin-top:1.8rem;grid-template-columns:1fr}
-@media(min-width:760px){.adv-cap .ac-fit{grid-template-columns:1fr 1fr;gap:3rem}}
-.adv-cap .ac-fit h3{margin-bottom:.9rem;padding-bottom:.6rem;border-bottom:2px solid var(--ac-accent)}
-.adv-cap .ac-fit .ac-no h3{border-bottom-color:var(--ac-mark)}
-.adv-cap .ac-fit ul{margin:0;padding-left:1.1rem;color:var(--ac-soft)}
-.adv-cap .ac-fit li{margin-bottom:.55rem}
-
-/* process */
-.adv-cap .ac-steps{counter-reset:s;list-style:none;margin:1.8rem 0 0;padding:0;max-width:64ch}
-.adv-cap .ac-steps li{counter-increment:s;position:relative;padding:0 0 1.35rem 3.2rem;border-left:1px solid var(--ac-rule);margin-left:.6rem}
-.adv-cap .ac-steps li:last-child{border-left-color:transparent;padding-bottom:0}
-.adv-cap .ac-steps li::before{
-  content:counter(s);position:absolute;left:-.72rem;top:-.15rem;width:1.45rem;height:1.45rem;border-radius:50%;
-  background:var(--paper);border:1px solid var(--ac-accent);color:var(--ac-accent);
-  font-family:var(--serif);font-size:.85rem;line-height:1.38rem;text-align:center;font-weight:500;
-}
-.adv-cap .ac-steps b{display:block;font-weight:600;margin-bottom:.15rem;color:var(--ac-ink)}
-.adv-cap .ac-steps span{color:var(--ac-soft);font-size:.95rem}
-.adv-cap .ac-when{color:var(--ac-mark);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;display:block;margin-top:.3rem}
-
-/* confidentiality + close */
-.adv-cap .ac-confid{background:var(--ac-panel)}
-.adv-cap .ac-body-copy{margin-top:1rem}
-.adv-cap .ac-close h2{max-width:16ch}
-.adv-cap .ac-close .ac-col{margin-top:.9rem}
-.adv-cap .ac-close .btn{margin-top:1.4rem}
-.adv-cap .ac-disclosure{max-width:70ch;font-size:.83rem;color:var(--ac-soft);margin:0}
-</style>
-
-<div class="adv-cap">
-
-  <div class="ac-wrap ac-hero">
-    <span class="eyebrow ac-eyebrow">Advizo Capital · Exit advisory</span>
-    <h1 style="margin-top:.5rem">Most owners discover their business isn't sellable <em class="serif-it">in the room where they're trying to sell it.</em></h1>
-    <p class="ac-sub">Advizo Capital prepares owner-led businesses for sale, then runs the process through to close. <strong>We prepare first.</strong> By the time a buyer is in the room, the answers already exist.</p>
-    <div class="ac-cta-wrap">
-      <a class="btn btn-primary" href="/contact/?enquiry=capital">Request a confidential conversation <span class="arr">→</span></a>
-      <span class="ac-note">No obligation. Nothing leaves the room without your written instruction.</span>
+<!-- ===================== HERO ===================== -->
+<section class="hero" data-screen-label="Home — Hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap-wide hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow reveal in">India · GCC · USA</span>
+      <h1 class="display reveal in d1">Built for leaders who <span class="serif-it">need more than advice.</span></h1>
+      <p class="lede reveal in d2" style="max-width:46ch; margin-top:1.6rem">
+        We find what's slowing growth, where AI pays off, and we stay until it's working.</p>
+      <p class="hero-tag reveal in d2">Strategy · Applied AI · Implementation.</p>
+      <div class="hero-cta reveal in d3">
+        <a class="btn btn-gold" href="/contact/">Book a Growth &amp; AI Diagnostic <span class="arr">→</span></a>
+        <a class="btn btn-ghost" href="/services/">Explore our services</a>
+      </div>
+      <div class="hero-meta reveal in d4">
+        <div><span class="stat-n" style="font-size:2.1rem">6</span><span class="hm-l">Productized practices</span></div>
+        <div class="hm-div"></div>
+        <div><span class="stat-n" style="font-size:2.1rem">3</span><span class="hm-l">Markets, fluent in each</span></div>
+        <div class="hm-div"></div>
+        <div><span class="stat-n" style="font-size:2.1rem">21<span style="font-size:1.1rem">days</span></span><span class="hm-l">From kickoff to roadmap</span></div>
+      </div>
+    </div>
+    <div class="hero-chart" id="heroCharts" aria-label="Animated growth metrics — revenue, operations and marketing">
+      <div class="hero-panel">
+        <div class="hero-panel-top">
+          <span class="hp-dot"></span><span class="hp-dot"></span><span class="hp-dot"></span>
+          <span class="hp-title" data-hp-title>Revenue trajectory</span>
+          <span class="hp-live"><i></i>live</span>
+        </div>
+        <div class="hc-tabs" role="tablist" aria-label="Choose a metric">
+          <button class="hc-tab active" type="button" role="tab" data-chart="revenue">Revenue</button>
+          <button class="hc-tab" type="button" role="tab" data-chart="operations">Operations</button>
+          <button class="hc-tab" type="button" role="tab" data-chart="marketing">Marketing</button>
+          <span class="hc-ink" data-hc-ink></span>
+        </div>
+        <div class="hc-stage">
+          <div class="hc-readout">
+            <span class="hc-delta" data-hc-delta>+40%</span>
+            <span class="hc-cap" data-hc-cap>revenue in 14 months</span>
+          </div>
+          <svg class="hero-svg" data-hc-svg viewBox="0 0 600 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"></svg>
+        </div>
+        <div class="hc-progress" aria-hidden="true"><i data-hc-progress></i></div>
+      </div>
+      <span class="hero-chip chip-break" data-depth="1.5" data-hc-chip="a"><strong>+40%</strong> in 14 months</span>
+      <span class="hero-chip chip-plateau" data-depth="1.0" data-hc-chip="b">Stuck at ₹3.2 Cr</span>
     </div>
   </div>
+  <div class="hero-scroll" aria-hidden="true"><span>Scroll</span><i></i></div>
+</section>
 
-  <section class="ac-wrap">
-    <span class="eyebrow ac-eyebrow">The problem</span>
-    <h2>What a buyer finds</h2>
-    <p class="ac-lede">Businesses rarely fail to sell on price. They fail on what diligence turns up in week six — and by then the leverage has already moved to the other side of the table.</p>
-    <ul class="ac-find">
-      <li><b>The business is the owner</b><span>Key relationships, pricing decisions and supplier terms live in your head. A buyer reads that as an asset that walks out on completion day.</span></li>
-      <li><b>The numbers don't reconcile</b><span>Management accounts, tax filings and bank statements tell three versions of the same year. Every gap becomes a discount.</span></li>
-      <li><b>Revenue sits on too few names</b><span>Two clients at forty percent of turnover. Defensible in operation, expensive in valuation.</span></li>
-      <li><b>No layer beneath you</b><span>No second line means the buyer is purchasing a job, not a company — and will price it that way.</span></li>
-      <li><b>Contracts, licences and IP are informal</b><span>Verbal supplier terms, unassigned trademarks, leases in a personal name. Each one is a condition precedent that delays close.</span></li>
-      <li><b>Nothing is assembled</b><span>No data room, no historical pack, no answer to the twelve questions every buyer asks. Delay reads as concealment.</span></li>
-    </ul>
-  </section>
+<!-- ===================== POSITIONING / PROOF STRIP ===================== -->
+<section class="strip clients-strip">
+  <div class="wrap-wide reveal">
+    <span class="clients-label">Trusted by teams across India, the GCC &amp; the USA</span>
+    <div class="clients-row">
+      <span class="client">Wow! Momo</span>
+      <span class="client">Shankar IAS</span>
+      <span class="client">QR678</span>
+      <span class="client">Datastride · Sia</span>
+      <span class="client">Stentor AI</span>
+      <span class="client">Solin Energy</span>
+    </div>
+  </div>
+</section>
 
-  <section class="ac-wrap ac-alt">
-    <span class="eyebrow ac-eyebrow">Engagement</span>
-    <h2>How we work</h2>
-    <p class="ac-lede">Two phases, priced separately. You can stop after the first — many owners do, and hold a stronger business for it.</p>
-    <div class="ac-phases">
-      <div class="ac-phase">
-        <span class="ac-tag">Phase one</span>
-        <h3>Exit readiness</h3>
-        <p>Sixty to ninety days inside the business, fixing what diligence would otherwise find. We visit the site. We look at the operation the way an operator does, not the way a spreadsheet does.</p>
-        <ul>
-          <li>Diligence gap assessment against buyer checklists</li>
-          <li>Financial clean-up and normalised earnings</li>
-          <li>Owner-dependency reduction plan</li>
-          <li>Contract, licence and IP tidy-up</li>
-          <li>Data room built and populated</li>
-          <li>Blind teaser and information memorandum</li>
-          <li>Indicative valuation range with the evidence behind it</li>
-        </ul>
-        <p class="ac-fee">Fixed retainer. Credited against the success fee if you proceed.</p>
+<!-- ===================== THE GAP ===================== -->
+<section class="section-pad gap-sec">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Our perspective</span>
+      <h2 class="h1 balance" style="margin:.5rem 0 0">The advisory market has a gap.<br><span class="muted">We were built for it.</span></h2>
+    </div>
+    <div class="gap-grid">
+      <article class="gap-card reveal d1">
+        <div class="gap-card-top"><span class="gap-num">01</span><span class="gap-tag">The market</span></div>
+        <h3 class="h3">Enterprise firms serve the top of the pyramid.</h3>
+        <p class="pretty muted">Big consultancies run on enterprise economics — long cycles, layered teams, premium fees. Growth businesses get templates and junior teams built for someone else.</p>
+        <span class="gap-foot">Growth gets templates, not partners</span>
+      </article>
+      <article class="gap-card reveal d2">
+        <div class="gap-card-top"><span class="gap-num">02</span><span class="gap-tag">The need</span></div>
+        <h3 class="h3">Growth businesses don't need reports. They need operators.</h3>
+        <p class="pretty muted">Our clients need partners who've run distribution networks, built sales engines and launched products — and who stay through execution, not just diagnosis.</p>
+        <span class="gap-foot">We stay through execution</span>
+      </article>
+      <article class="gap-card reveal d3">
+        <div class="gap-card-top"><span class="gap-num">03</span><span class="gap-tag">The firm</span></div>
+        <h3 class="h3">Cross-border ambition needs fluency in every market.</h3>
+        <p class="pretty muted">Indian businesses entering the Gulf and the USA — and global products entering India — need advisors equally at home in each market. That is the firm we built.</p>
+        <span class="gap-foot">Fluent in India, GCC &amp; USA</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SERVICES ===================== -->
+<section class="section-pad services-sec panel-paper2" id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">What we sell</span>
+      <h2 class="h1 balance" style="margin:.5rem 0 0">Four ways to work with us.<br><span class="muted">One simple way in.</span></h2>
+      <p class="lede" style="max-width:56ch; margin-top:1.1rem">Most clients start with a diagnostic, then either keep us on as their strategy team or have us build the system they're missing — strategy, transformation and production-grade AI, with a KPI promise on every engagement.</p>
+    </div>
+
+    <div class="svc-grid">
+      <a href="/services/#strategy-office" class="svc-card dark reveal">
+        <div class="svc-top">
+          <span class="chip" style="background:var(--gold);color:var(--green);border-color:transparent">Flagship</span>
+          <span class="svc-flag-note">Ongoing partnership</span>
+        </div>
+        <h3 class="h3" style="margin:.1rem 0 0">Your strategy team, on subscription</h3>
+        <p class="svc-tm">ADVIZO STRATEGY OFFICE™</p>
+        <p class="pretty">A complete strategy function without the headcount — a monthly strategy session, a live KPI scorecard we report against, and a board-grade deliverable. Senior judgment on tap, accountable to your numbers.</p>
+        <span class="svc-kpi">A written scorecard from day one · 48-hour advisory SLA</span>
+      </a>
+
+      <a href="/services/#diagnostic" class="svc-card reveal d1">
+        <div class="svc-top"><span class="svc-no">01</span><span class="svc-tag-pill">Start here</span></div>
+        <h3 class="h3">Growth &amp; AI Diagnostic</h3>
+        <p class="svc-tm">ADVIZO LENS™</p>
+        <p class="pretty muted">A 3-week examination of your revenue engine and AI opportunity — ending in a 90-day roadmap your team can execute.</p>
+        <span class="svc-kpi">Delivered in 21 days · ≥5 quantified opportunities or the readout is free</span>
+      </a>
+
+      <a href="/services/#transformation" class="svc-card reveal d2">
+        <div class="svc-top"><span class="svc-no">02</span><span class="svc-tag-pill">Build</span></div>
+        <h3 class="h3">Transformation Programs</h3>
+        <p class="svc-tm">ADVIZO SHIFT™</p>
+        <p class="pretty muted">Fixed-scope programs that end with a working system, not a deck — Sales Engine Build, Market Entry and Organization Design.</p>
+        <span class="svc-kpi">Success metric written into the contract before we start</span>
+      </a>
+
+      <a href="/services/#ai" class="svc-card reveal d3">
+        <div class="svc-top"><span class="svc-no">03</span><span class="svc-tag-pill">Build</span></div>
+        <h3 class="h3">AI &amp; Digital Implementation</h3>
+        <p class="svc-tm">ADVIZO INTELLIGENCE™</p>
+        <p class="pretty muted">Production-grade AI with a measurable return — we find the highest-ROI workflows, pilot in six weeks, deploy, and stay accountable for the result.</p>
+        <span class="svc-kpi">Every pilot carries a pre-agreed ROI target · 8-week time-to-value</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== INDUSTRIES ===================== -->
+<section class="section-pad ind-sec">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Who we serve</span>
+      <h2 class="h1 balance" style="margin:.5rem 0 0">Specialist practitioners, not generalists.</h2>
+      <p class="lede" style="max-width:50ch; margin-top:1.1rem">Three focus sectors where our depth compounds — each backed by named engagements.</p>
+    </div>
+    <div class="ind-grid">
+      <a href="/industries/#healthcare" class="ind-card hover-img reveal d1">
+        <img class="ind-ph" src="/assets/case-health.jpg" alt="Health & Wellness case study">
+        <div class="ind-body">
+          <span class="chip">Sector 01</span>
+          <h3 class="h3">Healthcare &amp; Wellness</h3>
+          <p class="muted pretty">Clinic networks, B2B channels and India market-entry for science-led health brands.</p>
+          <span class="link-arr">QR678 case study <span class="arr">→</span></span>
+        </div>
+      </a>
+      <a href="/industries/#education" class="ind-card hover-img reveal d2">
+        <img class="ind-ph" src="/assets/case-education.jpg" alt="Education & EdTech case study">
+        <div class="ind-body">
+          <span class="chip">Sector 02</span>
+          <h3 class="h3">Education &amp; EdTech</h3>
+          <p class="muted pretty">National expansion, digital-first funnels and student-acquisition engines for institutions.</p>
+          <span class="link-arr">iTopper case study <span class="arr">→</span></span>
+        </div>
+      </a>
+      <a href="/industries/#technology" class="ind-card hover-img reveal d3">
+        <img class="ind-ph" src="/assets/case-tech.jpg" alt="Tech, SaaS & Manufacturing case study">
+        <div class="ind-body">
+          <span class="chip">Sector 03</span>
+          <h3 class="h3">Tech, SaaS &amp; Manufacturing</h3>
+          <p class="muted pretty">Cross-border GTM, product validation and sales-engine design for India↔Gulf↔USA corridors.</p>
+          <span class="link-arr">Datastride · Sia case study <span class="arr">→</span></span>
+        </div>
+      </a>
+    </div>
+    <div class="reveal" style="margin-top:2.6rem">
+      <a class="link-arr" href="/industries/">See all seven verticals we cover <span class="arr">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== METHOD ===================== -->
+<section class="section-pad method-sec panel-dark">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow no-rule" style="color:var(--gold)"><span style="width:26px;height:1px;background:var(--gold);display:inline-block;margin-right:.7em"></span>How we engage</span>
+      <h2 class="h1 balance" style="margin:.5rem 0 0; color:#fff">A disciplined path from<br>diagnosis to results.</h2>
+    </div>
+    <div class="method-grid">
+      <div class="method-step ca-anim ca-right"><span class="ms-no">01</span><h4>Discovery</h4><p>A diagnostic that maps current state, goals and constraints — fixed scope, fixed timeline.</p></div>
+      <div class="method-step ca-anim ca-right"><span class="ms-no">02</span><h4>Diagnosis</h4><p>Root-cause analysis of the revenue engine and an ROI-ranked AI opportunity map.</p></div>
+      <div class="method-step ca-anim ca-right"><span class="ms-no">03</span><h4>Strategy Design</h4><p>A 90-day roadmap co-created with your team — never a generic template.</p></div>
+      <div class="method-step ca-anim ca-right"><span class="ms-no">04</span><h4>Execution</h4><p>Hands-on builds with your team on the ground — playbooks, processes, tooling.</p></div>
+      <div class="method-step ca-anim ca-right"><span class="ms-no">05</span><h4>Results &amp; Scale</h4><p>Outcomes measured against a contracted metric, documented, and compounded.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== WHY US ===================== -->
+<section class="section-pad why-sec panel-cream" id="why">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Why Consult Advizo</span>
+      <h2 class="h1 balance" style="margin:.5rem 0 0">Senior attention. Specialist depth.<br>Built for your scale.</h2>
+    </div>
+    <p class="lede reveal d1" style="max-width:56ch; margin:-1.4rem 0 2.4rem">A side-by-side on what changes when you work with a firm built for growth businesses — not one squeezing you into an enterprise model.</p>
+    <div class="why-table">
+      <div class="why-row why-head">
+        <span class="why-dim"></span>
+        <span class="why-us">Consult Advizo</span>
+        <span class="why-them">Large consulting firms</span>
       </div>
-      <div class="ac-phase">
-        <span class="ac-tag">Phase two</span>
-        <h3>Transaction</h3>
-        <p>We take the business to qualified capital and stay in the room until it closes. You are never introduced and left alone.</p>
-        <ul>
-          <li>Buyer and investor identification, screened against your terms</li>
-          <li>Staged, permission-based disclosure</li>
-          <li>Meetings arranged, attended and followed up</li>
-          <li>Indicative offers negotiated to LOI</li>
-          <li>Diligence managed so it doesn't consume your week</li>
-          <li>Coordination with your legal and tax counsel to completion</li>
-        </ul>
-        <p class="ac-fee">An onboarding fee to begin the mandate, then a success fee on completion. Both agreed in writing before we start.</p>
-      </div>
+      <div class="why-row ca-anim ca-down"><span class="why-dim">Focus</span><span class="why-us">100% growth &amp; mid-market</span><span class="why-them">Enterprise-first; growth is an afterthought</span></div>
+      <div class="why-row ca-anim ca-down"><span class="why-dim">Pricing</span><span class="why-us">Right-sized, published, flexible</span><span class="why-them">Premium, built for enterprise budgets</span></div>
+      <div class="why-row ca-anim ca-down"><span class="why-dim">Turnaround</span><span class="why-us">Agile, execution-led delivery</span><span class="why-them">Slow, process-heavy cycles</span></div>
+      <div class="why-row ca-anim ca-down"><span class="why-dim">Domain depth</span><span class="why-us">Industry-specialist practitioners</span><span class="why-them">Generalist teams running templates</span></div>
+      <div class="why-row ca-anim ca-down"><span class="why-dim">Relationship</span><span class="why-us">Direct with firm leadership</span><span class="why-them">Junior teams; senior sign-off only</span></div>
+      <div class="why-row ca-anim ca-down"><span class="why-dim">Markets</span><span class="why-us">Fluent in India, GCC &amp; USA</span><span class="why-them">Single-market, poorly adapted</span></div>
     </div>
-  </section>
-
-  <section class="ac-band">
-    <div class="ac-wrap">
-      <span class="eyebrow ac-eyebrow" style="color:var(--gold)">Why us</span>
-      <p class="ac-quote">We don't consult. <em>We operate.</em></p>
-      <p>Most people who bring you a buyer have never run a business. We have built and run operations across healthcare, food and beverage, education, retail and technology — which is why our readiness work changes the number rather than describing it.</p>
-      <p>It is also why we say no. If a business isn't ready, we will tell you in the first conversation rather than take it to market and let a buyer tell you eight months later.</p>
+    <div class="why-foot reveal d2">
+      <p><strong>The short version:</strong> senior people, sector depth and cross-border fluency — sized to your business, not an enterprise budget.</p>
+      <a class="link-arr" href="/services/">See how we work <span class="arr">→</span></a>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="ac-wrap">
-    <span class="eyebrow ac-eyebrow">Fit</span>
-    <h2>Who we work with</h2>
-    <div class="ac-fit">
-      <div class="ac-yes">
-        <h3>A fit</h3>
-        <ul>
-          <li>Owner-led businesses with annual revenue above $1M (₹8 Cr and up)</li>
-          <li>Trading profitably, past product-market fit</li>
-          <li>India, the GCC or the United States</li>
-          <li>Owners planning an exit in the next twelve to thirty-six months</li>
-          <li>Willing to have the business examined honestly before it goes to market</li>
-        </ul>
-      </div>
-      <div class="ac-no">
-        <h3>Not a fit</h3>
-        <ul>
-          <li>Distressed sales requiring a close in under ninety days</li>
-          <li>Businesses that cannot produce three years of financials</li>
-          <li>Owners testing the market with no intention to transact</li>
-          <li>Pre-revenue or concept-stage ventures</li>
-          <li>Anyone seeking an introduction only, with no preparation</li>
-        </ul>
-      </div>
+<!-- ===================== CTA BAND ===================== -->
+<section class="cta-band">
+  <div class="wrap cta-inner reveal">
+    <div>
+      <span class="eyebrow no-rule" style="color:var(--gold)">Ready to grow</span>
+      <h2 class="h1" style="color:#fff; margin:.6rem 0 0; max-width:18ch">Start with a Growth &amp; AI Diagnostic.</h2>
+      <p class="lede" style="color:#cfe0d6; max-width:48ch; margin-top:1rem">A senior-led, fixed-scope diagnostic of where your business stands — and where it can go. Delivered in 21 days, or the readout is free.</p>
     </div>
-  </section>
-
-  <section class="ac-wrap ac-alt">
-    <span class="eyebrow ac-eyebrow">Process</span>
-    <h2>What happens, and when</h2>
-    <ol class="ac-steps">
-      <li><b>Confidential conversation</b><span>Ninety minutes. Your objective, your timeline, your number. No documents change hands.</span><span class="ac-when">Week 0</span></li>
-      <li><b>Readiness assessment</b><span>We come to you and look at the business properly. You receive a written assessment of what a buyer will find and what it will cost you.</span><span class="ac-when">Weeks 1–3</span></li>
-      <li><b>Preparation</b><span>We fix what can be fixed and document what can't. Data room built, teaser and memorandum drafted, valuation evidenced.</span><span class="ac-when">Weeks 3–12</span></li>
-      <li><b>Market approach</b><span>Blind teaser to a screened list you approve, name by name. Nothing is disclosed without your written instruction.</span><span class="ac-when">Months 3–6</span></li>
-      <li><b>Negotiation and diligence</b><span>Offers compared on structure as well as price. We manage the diligence request list so it doesn't land on your desk.</span><span class="ac-when">Months 6–12</span></li>
-      <li><b>Completion</b><span>Alongside your legal and tax advisers through signing, conditions and payment.</span><span class="ac-when">Months 9–18</span></li>
-    </ol>
-  </section>
-
-  <section class="ac-wrap ac-confid">
-    <span class="eyebrow ac-eyebrow">Discretion</span>
-    <h2>Confidentiality</h2>
-    <div class="ac-col ac-body-copy">
-      <p>The risk that keeps owners from starting is not the fee. It is staff, suppliers, competitors or clients hearing the business is for sale before there is anything to tell them.</p>
-      <p>Everything moves in stages. The market first sees a blind profile with no name, no location and no identifying detail. Buyers sign a non-disclosure agreement before anything further. You approve every name on the list before it is approached, and each further layer of disclosure is released on your written instruction, not ours.</p>
-      <p>Our own engagement is covered by mutual non-disclosure from the first meeting, whether or not we go on to work together.</p>
+    <div class="cta-act">
+      <a class="btn btn-gold" href="/contact/">Book your Diagnostic <span class="arr">→</span></a>
+      <a class="btn btn-on-dark" href="/services/#lens">See what's included</a>
     </div>
-  </section>
-
-  <section class="ac-wrap ac-close">
-    <span class="eyebrow ac-eyebrow" style="color:var(--green-500)">Get started</span>
-    <h2>Start with a conversation, not a mandate.</h2>
-    <div class="ac-col">
-      <p>Ninety minutes, under non-disclosure, no cost. You will leave knowing what your business looks like to a buyer today — useful whether or not you sell, and whether or not you work with us.</p>
-    </div>
-    <a class="btn btn-gold" href="/contact/?enquiry=capital">Request a confidential conversation <span class="arr">→</span></a>
-    <span class="ac-note">Enquiries are read by a partner, not a mailbox.</span>
-  </section>
-
-  <section class="ac-wrap">
-    <p class="ac-disclosure">Advizo Capital is a practice line of Consult Advizo (Aortic Innovations Pvt. Ltd.). We provide advisory services. We do not hold client funds, we do not manage a fund, and nothing on this page is an offer, solicitation or recommendation to buy or sell any security or interest in any business. Services and their availability vary by jurisdiction.</p>
-  </section>
-
-</div>
-
+  </div>
+</section>
 
 <script src="/advizo.js"></script>
+<script src="/hero-charts.js"></script>
+<script>
+/* Keyframe scroll-in: engage boxes (right-to-left) + comparison rows (top-to-bottom), replayed on each entry */
+(function(){
+  if(!('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('ca-ready');
+  function seq(container, sel, reverse, step){
+    if(!container) return;
+    var items = [].slice.call(container.querySelectorAll(sel));
+    if(reverse) items.reverse();
+    new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          items.forEach(function(el,i){ setTimeout(function(){ el.classList.add('ca-play'); }, i*step); });
+        } else {
+          items.forEach(function(el){ el.classList.remove('ca-play'); });
+        }
+      });
+    }, { threshold:0.18 }).observe(container);
+  }
+  seq(document.querySelector('.method-grid'), '.method-step', false, 340);
+  seq(document.querySelector('.why-table'), '.why-row.ca-down', false, 150);
+})();
+</script>
+
+<template id="__bundler_thumbnail">
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><rect width="100" height="100" fill="#07452c"/><path d="M26 40 L44 50 L26 60 Z" fill="#0c5638"/><path d="M40 32 L60 43 L40 54 Z" fill="#d2af47"/><path d="M46 46 L68 58 L46 70 Z" fill="#00227b"/></svg>
+</template>
 </body>
 </html>
