@@ -6,6 +6,17 @@
 <title>Insights — Consult Advizo</title>
 <meta name="description" content="Field notes on growth, AI implementation and cross-border expansion for mid-market companies.">
 <link rel="stylesheet" href="/advizo.css">
+<style>
+  /* research-paper blocks */
+  .art-h3{ font-family:var(--serif); font-weight:500; font-size:1.28rem; line-height:1.3; letter-spacing:-.01em; margin:2.3rem 0 .3rem; color:var(--ink); }
+  .art-table-wrap{ overflow-x:auto; margin:1.7rem 0 .6rem; border:1px solid var(--line); border-radius:12px; -webkit-overflow-scrolling:touch; }
+  .art-table{ border-collapse:collapse; width:100%; min-width:560px; font-size:.92rem; line-height:1.5; }
+  .art-table th{ background:var(--green); color:#fff; text-align:left; font-weight:600; font-family:var(--sans); font-size:.78rem; letter-spacing:.04em; text-transform:uppercase; padding:12px 14px; vertical-align:top; }
+  .art-table td{ padding:11px 14px; border-top:1px solid var(--line); vertical-align:top; color:var(--ink-soft); }
+  .art-table tbody tr:nth-child(even){ background:var(--paper-2); }
+  .art-table td:first-child{ color:var(--ink); font-weight:500; }
+  .art-source{ font-size:.82rem; color:var(--ink-soft); margin:.2rem 0 1.6rem; font-style:italic; }
+</style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BK64XNJ0NB"></script>
 <script>
@@ -70,7 +81,10 @@
   function block(b){
     if(b.type==='p') return '<p class="'+(b.lead?'art-lead':'art-p')+'">'+esc(b.text)+'</p>';
     if(b.type==='h2') return '<h2 class="art-h2">'+esc(b.text)+'</h2>';
+    if(b.type==='h3') return '<h3 class="art-h3">'+esc(b.text)+'</h3>';
     if(b.type==='list') return '<ul class="art-list">'+b.items.map(function(i){return '<li>'+esc(i)+'</li>';}).join('')+'</ul>';
+    if(b.type==='table') return '<div class="art-table-wrap"><table class="art-table">'+(b.head?'<thead><tr>'+b.head.map(function(h){return '<th>'+esc(h)+'</th>';}).join('')+'</tr></thead>':'')+'<tbody>'+(b.rows||[]).map(function(r){return '<tr>'+r.map(function(c){return '<td>'+esc(c)+'</td>';}).join('')+'</tr>';}).join('')+'</tbody></table></div>';
+    if(b.type==='source') return '<p class="art-source">'+esc(b.text)+'</p>';
     if(b.type==='callout') return '<aside class="art-callout"><span class="art-callout-mark">“</span><p>'+esc(b.text)+'</p></aside>';
     if(b.type==='stat') return '<div class="art-stats">'+b.items.map(function(s){return '<div class="art-stat"><span class="art-stat-n">'+s.n+'</span><span class="art-stat-l">'+s.label+'</span></div>';}).join('')+'</div>';
     if(b.type==='steps') return '<div class="art-steps">'+b.items.map(function(s){return '<div class="art-step"><span class="art-step-n">'+s.n+'</span><div><h3 class="art-step-t">'+s.title+'</h3><p>'+s.text+'</p></div></div>';}).join('')+'</div>';
@@ -118,8 +132,5 @@
   window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
 })();
 </script>
-<template id="__bundler_thumbnail">
-<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><rect width="100" height="100" fill="#fbfbf8"/><rect x="24" y="26" width="52" height="7" rx="3.5" fill="#07452c"/><rect x="24" y="42" width="52" height="5" rx="2.5" fill="#9aa69f"/><rect x="24" y="52" width="52" height="5" rx="2.5" fill="#9aa69f"/><rect x="24" y="62" width="34" height="5" rx="2.5" fill="#9aa69f"/><rect x="24" y="74" width="20" height="6" rx="3" fill="#d2af47"/></svg>
-</template>
 </body>
 </html>
