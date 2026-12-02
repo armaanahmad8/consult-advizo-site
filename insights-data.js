@@ -4,9 +4,569 @@
    ========================================================================= */
 window.ADVIZO_INSIGHTS = [
 
+/* ============ RESEARCH: AI & THE FUTURE OF MANAGEMENT CONSULTING ============ */
+{
+  "id": "ai-future-management-consulting-2026",
+  "download": "/assets/research/ai-future-management-consulting-2026.html",
+  "featured": true,
+  "kind": "Article",
+  "category": "Industry Trends",
+  "title": "AI and the Future of Management Consulting",
+  "dek": "What changed from 2023 to 2026, how far a firm can rely on AI, and how it should operate now — the data behind the repricing of the consulting hour, read across the Gulf, the US and India.",
+  "readTime": "15 min read",
+  "metric": "GCC · USA · India · 2023–2026",
+  "note": "How this brief was verified: every figure was checked against its cited source on 2 December 2026. Where a company's own statement and press coverage differ, the company's statement is used. Market forecasts are projections by the named analysts, not reported results. Statements framed as recommendations or expectations are the author's view. This brief is general information, not investment, legal or financial advice. Prepared by Consult Advizo.",
+  "body": [
+    {
+      "type": "p",
+      "lead": true,
+      "text": "Firms that sell hours and decks are being repriced. Firms that sell outcomes, proprietary data and accountable judgment are better placed. AI cut the value of the consulting hour, not the demand for advice."
+    },
+    {
+      "type": "stat",
+      "items": [
+        {
+          "n": "20,000",
+          "label": "McKinsey AI agents working alongside about 40,000 staff"
+        },
+        {
+          "n": "~25%",
+          "label": "of McKinsey global fees are now outcome-based, the rest still time and effort"
+        },
+        {
+          "n": "+40% / −19 pts",
+          "label": "AI quality lift on tasks it handles well; accuracy drop on tasks outside its zone"
+        },
+        {
+          "n": "95%",
+          "label": "of enterprise generative AI pilots show no measurable P and L impact (MIT NANDA)"
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "AI cut the value of the consulting hour, not the demand for advice"
+    },
+    {
+      "type": "h3",
+      "text": "Adoption at the top is universal"
+    },
+    {
+      "type": "p",
+      "text": "McKinsey's CEO said in January 2026 that about 20,000 AI agents work alongside about 40,000 staff (Fortune). EY put $1.4bn behind an agentic platform (Bloomberg Law) and Deloitte committed $3bn through FY2030 (Fortune)."
+    },
+    {
+      "type": "h3",
+      "text": "The pyramid is thinning at the base, not collapsing"
+    },
+    {
+      "type": "p",
+      "text": "MBB firms held starting salaries flat for a third year in 2026 (Irish Times / FT), and by 2025 AI roles outnumbered entry-level consultant roles at top firms (Revelio Labs)."
+    },
+    {
+      "type": "h3",
+      "text": "Pricing is moving to outcomes, slowly"
+    },
+    {
+      "type": "p",
+      "text": "About a quarter of McKinsey's global fees are now outcome-based. The rest is still time and effort (Business Insider via Yahoo)."
+    },
+    {
+      "type": "h3",
+      "text": "AI fails at the edges, and the edges are where clients pay most"
+    },
+    {
+      "type": "p",
+      "text": "In the BCG and Harvard field study, AI lifted quality about 40% on tasks it handles well. On tasks outside that zone, AI users were 19 percentage points less likely to get the right answer (HBS)."
+    },
+    {
+      "type": "h3",
+      "text": "AI increases the supply of consulting faster than the demand for it"
+    },
+    {
+      "type": "p",
+      "text": "Clients are building in-house teams. Growth in the Gulf, one of the fastest-growing consulting markets, slowed in 2025, and Saudi Arabia cut back consulting spend in 2026 (Enterprise AM)."
+    },
+    {
+      "type": "callout",
+      "text": "What a firm should do: run a small senior core on top of an AI production layer, with a separate verification layer. Sell outcomes and implementation, not effort. Treat proprietary data as the main asset, and govern AI use the way an audit function governs judgment."
+    },
+    {
+      "type": "p",
+      "text": "Caveat on the evidence: most adoption figures come from firms that also sell AI services. Treat their productivity claims as marketing until clients see them in fees and results. Value is moving from Advise to Build and Run. The test for every engagement is what the client keeps and runs after the work is done, not the hours or pages that went into it."
+    },
+    {
+      "type": "h2",
+      "text": "Three phases in three years: experiment, platform, reprice"
+    },
+    {
+      "type": "p",
+      "text": "In 2023, firms experimented with chat assistants. In 2024 and 2025 they rolled out firm-wide platforms and agents. In 2026 the business model itself started to reprice. Clients now buy proof. Every proposal should name the measurable result it targets and how that result will be checked."
+    },
+    {
+      "type": "h3",
+      "text": "Key events, newest first"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Date",
+        "Event",
+        "Why it matters"
+      ],
+      "rows": [
+        [
+          "Oct 2026",
+          "GCC strategy hiring turns positive for the first time in about 10 quarters, but the hiring goes to in-house corporate teams (Enterprise AM)",
+          "Clients are building capability rather than buying it"
+        ],
+        [
+          "May 2026",
+          "Saudi government entities reportedly told to cut or freeze consultant payments and stop new awards. The Ministry of Finance disputed the report (Consultancy-me)",
+          "The region's growth engine is now fee- and results-sensitive"
+        ],
+        [
+          "Apr 2026",
+          "BCG reports 2025 revenue of $14.4bn. AI- and tech-focused services were over 40% of revenue, and AI services grew 25% year on year (BCG)",
+          "AI is now a core revenue line, not a side practice"
+        ],
+        [
+          "Jan 2026",
+          "McKinsey and AWS launch the Amazon McKinsey Group, with fees tied to outcomes (McKinsey, California Management Review)",
+          "Strategy, cloud and implementation sold as one package"
+        ],
+        [
+          "Jan 2026",
+          "McKinsey reports about 20,000 AI agents for about 40,000 staff and adds AI tools to graduate assessments (Fortune)",
+          "Agents are counted like headcount"
+        ],
+        [
+          "Dec 2025",
+          "McKinsey, BCG and Bain hold starting salaries flat for a third year (Irish Times / FT)",
+          "The entry tier is losing pricing power"
+        ],
+        [
+          "Nov 2025",
+          "McKinsey discloses that about a quarter of its fees are outcome-based (Business Insider via Yahoo)",
+          "The billable hour is no longer the only unit of sale"
+        ],
+        [
+          "Nov 2025",
+          "India notifies its DPDP Rules, with full obligations phased in by May 2027 (PIB)",
+          "Data handling becomes a compliance issue for AI-enabled delivery"
+        ],
+        [
+          "Oct 2025",
+          "Deloitte Australia refunds part of an A$440k government fee after AI-generated errors are found in a report (Fortune)",
+          "The first high-profile financial penalty for unverified AI output"
+        ],
+        [
+          "Sep 2025",
+          "Accenture announces an $865m restructuring and exits staff it cannot reskill. Generative AI bookings reach $5.1bn (Irish Times)",
+          "Workforce mix shifts toward AI skills even as revenue grows"
+        ],
+        [
+          "Aug 2025",
+          "MIT NANDA reports that about 95% of enterprise generative AI pilots show no measurable P&L impact (Computing)",
+          "Clients' implementation gap becomes the consulting opportunity"
+        ],
+        [
+          "Mar 2025",
+          "EY rolls out 150 tax agents to 80,000 staff on a $1.4bn platform. Deloitte launches Zora AI (Bloomberg Law)",
+          "The Big Four move from chatbots to agents"
+        ],
+        [
+          "Sep 2023",
+          "BCG and Harvard publish the “jagged frontier” field study of 758 consultants (HBS)",
+          "The first hard evidence on where AI helps and where it harms"
+        ],
+        [
+          "Jul 2023",
+          "McKinsey launches Lilli. Over 75% of staff use it monthly by mid-2025 (Entrepreneur)",
+          "Proprietary knowledge becomes queryable"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "AI compresses the hours the pyramid sells"
+    },
+    {
+      "type": "p",
+      "text": "Value is shifting from leverage toward proprietary assets, outcomes and implementation. Revenue has held up so far. Margin, mix and staffing are what is changing."
+    },
+    {
+      "type": "h3",
+      "text": "1. Leverage compression"
+    },
+    {
+      "type": "p",
+      "text": "Junior work (research, modelling, decks) used to be the margin engine. That is the work AI now drafts. Hiring at leading firms has fallen since its 2023 peak, and demand has tilted toward senior consultants (Revelio Labs). PwC cut graduate hiring in 2025 and said it would miss a target, set before generative AI, to add 100,000 staff by 2026 (Slashdot / FT). McKinsey's headcount fell more than 10% from a peak of about 45,000 (Irish Times). The risk most firms underrate: fewer juniors today means fewer experienced managers and partners in 6 to 10 years."
+    },
+    {
+      "type": "h3",
+      "text": "2. Revenue is growing, but the mix is changing"
+    },
+    {
+      "type": "p",
+      "text": "There is no consulting crash in the numbers yet. Accenture grew revenue 7% in the June to August 2025 quarter while cutting over 11,000 roles (Entrepreneur India). Gartner expects mid-single-digit global consulting growth through 2030, driven by AI and cybersecurity (Gartner). The growth is in AI implementation, not traditional strategy work: AI makes consulting more efficient, but it is not creating demand for more of it (Source Global Research)."
+    },
+    {
+      "type": "h3",
+      "text": "3. Pricing: from rate cards to outcomes"
+    },
+    {
+      "type": "p",
+      "text": "When AI cuts a six-week analysis to six days, time-and-materials billing hands the whole productivity gain to the client. Outcome-based pricing lets the firm keep a share of it, but it moves delivery risk onto the firm. Brynjolfsson and Petropoulos (Stanford, 2026) argue that outcome pricing works only where the consultant's contribution can be separated from other causes; where attribution is unclear, hybrid contracts (a fixed fee plus a variable part) are the end state, not a step toward pure outcome pricing. Most strategy work does not meet the attribution test cleanly."
+    },
+    {
+      "type": "h3",
+      "text": "4. Clients are in-sourcing"
+    },
+    {
+      "type": "p",
+      "text": "Over 80% of technology buyers surveyed by Source Global Research expect their internal IT teams to double within five years, though most also plan to use more consultants (City AM). In the Gulf, strategy hiring is recovering, but inside corporates rather than at consultancies. In India, global capability centres employ about 2.36 million people and increasingly do work that firms once bought from outside (TechRepublic)."
+    },
+    {
+      "type": "h3",
+      "text": "5. Quality failures now carry a financial cost"
+    },
+    {
+      "type": "p",
+      "text": "Deloitte Australia's welfare-compliance report contained invented references and a fabricated court quote. Deloitte refunded about A$97,000 and added an AI-use disclosure (CFO Dive). The amount was small; the lesson is not. One unverified footnote put a Big Four brand on front pages worldwide. Expect procurement teams, especially in government, to ask for AI-use disclosure and verification clauses."
+    },
+    {
+      "type": "h3",
+      "text": "6. New, AI-native competitors"
+    },
+    {
+      "type": "p",
+      "text": "Small boutiques, from a handful of people to a few hundred, run lean, senior-heavy teams with AI in place of junior layers. They target mid-market clients that cannot afford MBB fees (Business Insider via Yahoo). Stories of them winning Fortune 500 work are mostly anecdotal so far: the structural threat is real, but the evidence of share gains is thin. Lean, senior-heavy teams are now an advantage, not a constraint. The risk to manage is the apprenticeship — how analysts learn judgment when AI writes the first draft."
+    },
+    {
+      "type": "h2",
+      "text": "Rely on AI for production, not for judgment"
+    },
+    {
+      "type": "p",
+      "text": "AI can draft most first versions. A named human must own every claim the client acts on."
+    },
+    {
+      "type": "h3",
+      "text": "The evidence: a jagged frontier"
+    },
+    {
+      "type": "p",
+      "text": "In the BCG and Harvard field experiment with 758 consultants, AI lifted quality about 40% on tasks inside its zone and made consultants faster; on tasks outside that zone, AI users were 19 percentage points less likely to reach the right answer (HBS). Training people to use AI does not fix the failure mode. The risk is fluent, confident output on problems the model cannot actually solve. The study used 2023 models; the frontier has moved, but Deloitte's 2025 case shows it is still jagged."
+    },
+    {
+      "type": "callout",
+      "text": "AI drafts, people sign. Every figure put in front of a client should be opened at its source and owned by a named person."
+    },
+    {
+      "type": "h3",
+      "text": "Reliance by type of work"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Work type",
+        "Safe reliance today",
+        "Main failure mode",
+        "Control required"
+      ],
+      "rows": [
+        [
+          "Desk research and synthesis",
+          "High, as a draft",
+          "Invented sources and quotes",
+          "Open and check every cited source"
+        ],
+        [
+          "Slides, proposals, tone and formatting",
+          "High",
+          "Generic content, off-brand voice",
+          "Manager or partner review"
+        ],
+        [
+          "Data cleaning, modelling, code",
+          "High, with tests",
+          "Silent logic or formula errors",
+          "Reconcile to source data; test cases"
+        ],
+        [
+          "Interview and survey synthesis",
+          "Medium to high",
+          "Missed nuance, over-weighted outliers",
+          "Human reads a sample of transcripts"
+        ],
+        [
+          "Benchmarks and market sizing",
+          "Medium",
+          "Stale or made-up numbers",
+          "Triangulate with paid or primary data"
+        ],
+        [
+          "Problem framing and hypotheses",
+          "Medium, as a sparring partner",
+          "Ideas converge; less variety",
+          "Human leads; AI challenges"
+        ],
+        [
+          "Recommendations on new, ambiguous problems",
+          "Low",
+          "Confidently wrong answers",
+          "Senior judgment owns the call"
+        ],
+        [
+          "Stakeholder alignment, negotiation, change",
+          "Very low",
+          "Not an AI task: it is relational",
+          "Human"
+        ],
+        [
+          "Regulated or public outputs (government, audit, legal)",
+          "Assisted only",
+          "Liability and reputation",
+          "Named accountable signatory; AI-use disclosure"
+        ]
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "What the client-side data says"
+    },
+    {
+      "type": "p",
+      "text": "MIT's NANDA study found that about 95% of enterprise generative AI pilots had no measurable P&L impact. It blamed poor integration into workflows, not model quality (Computing). The figure comes from interviews, surveys and public deployment data, not audited financials, so treat it as directional. The direction is what matters: clients need implementation help more than decks, and a promise of AI-driven outcomes is a promise most organisations have not yet achieved."
+    },
+    {
+      "type": "h2",
+      "text": "Middle East, USA, India: one technology, three different markets"
+    },
+    {
+      "type": "p",
+      "text": "In the GCC the shift is from volume to proof. In the US it is from strategy to implementation. India is becoming both the AI delivery engine and a market in its own right."
+    },
+    {
+      "type": "table",
+      "head": [
+        "",
+        "GCC / Middle East",
+        "USA",
+        "India"
+      ],
+      "rows": [
+        [
+          "Market signal",
+          "$8.3bn in 2025, up 12%, down from 13.3% growth in 2024 (Enterprise AM)",
+          "Largest market, over 40% of global professional services (Source Global Research)",
+          "About 2,117 capability centres employing about 2.36m people (TechRepublic)"
+        ],
+        [
+          "AI dynamic",
+          "Two-thirds of clients expected to put more than 30% of 2025 consulting budgets toward AI (Consultancy-me)",
+          "Demand moving to AI implementation and monetisation; clients expanding in-house tech teams (City AM)",
+          "Capability centres added about 200,000 net staff in FY26, nearly twice IT services' 110,000 (TechRepublic)"
+        ],
+        [
+          "Buyer behaviour",
+          "Saudi clients more focused on fees and performance-linked contracts (AGBI)",
+          "Pressure for outcome pricing, longer sales cycles, more price sensitivity (Management Consulted)",
+          "Multinationals running AI work through their own centres"
+        ],
+        [
+          "Key risk",
+          "Fiscal tightening: 2026 Saudi payment-freeze reports; Neom left out of the pre-budget statement (Middle East Eye)",
+          "Federal spending cuts (about 8% of Accenture's revenue was US federal) (Reuters via Yahoo)",
+          "Data-protection compliance (DPDP Rules), fully in force by May 2027 (PIB)"
+        ],
+        [
+          "Where to win",
+          "Delivery over strategy decks; local presence; outcome-linked fees; Arabic-language and data-residency capability",
+          "Implementation, proprietary tools, mid-market clients the big firms underserve",
+          "Advisory to capability centres; DPDP readiness; India as an AI production hub"
+        ]
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Middle East"
+    },
+    {
+      "type": "p",
+      "text": "Megaproject-led growth made the Gulf the industry's bright spot through 2024, but 2026 changed the tone. Reports in May said Saudi entities were told to cut or freeze consultant payments. Source Global Research still projects 9 to 10% Saudi growth this year (AGBI). Growth continues, but clients want measurable delivery rather than large strategy teams, and scarce AI talent pushes up costs (Mordor Intelligence)."
+    },
+    {
+      "type": "h3",
+      "text": "USA"
+    },
+    {
+      "type": "p",
+      "text": "The US is the deepest AI-services market and the most competitive. Big firms are investing in proprietary platforms and alliances — the Amazon McKinsey Group, and Deloitte deploying Claude to 470,000 staff (Business Insider via AOL). A mid-size or boutique firm cannot win on scale there; it wins on sector depth and speed."
+    },
+    {
+      "type": "h3",
+      "text": "India"
+    },
+    {
+      "type": "p",
+      "text": "India is mainly a delivery and talent story. It has over 250,000 AI/ML professionals in capability centres, about 28% of global capability-centre AI talent (ORF). Capability centres compete with consultants for execution work, and are also a large client base that needs operating-model, governance and AI-scaling advice. A GCC-first focus now means a more demanding buyer: fee-sensitive and results-led. That favours operators who implement over advisers who present."
+    },
+    {
+      "type": "h2",
+      "text": "Three layers: judgment, production, verification"
+    },
+    {
+      "type": "p",
+      "text": "Rebuild the firm around a senior judgment core, an AI production layer and an independent verification layer. Then sell what the client keeps, not the time it took to make it."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Dimension",
+        "Pre-2023 model",
+        "AI-era model"
+      ],
+      "rows": [
+        [
+          "Team shape",
+          "Pyramid: many analysts under few partners",
+          "Diamond or obelisk: a senior-heavy core, a small analyst bench, agents doing production work"
+        ],
+        [
+          "What is sold",
+          "Hours, analysis, decks",
+          "Implemented change, outcomes, reusable tools and assets"
+        ],
+        [
+          "Pricing",
+          "Time and materials, fixed fee",
+          "Fixed fee plus an outcome-linked component; subscriptions for tools; time and materials only for staff augmentation"
+        ],
+        [
+          "Core asset",
+          "Partners' networks and document libraries",
+          "Proprietary, clean, searchable data and methods (as McKinsey did with Lilli)"
+        ],
+        [
+          "Quality control",
+          "Manager review of the deck",
+          "A separate verification step: source checks, model reconciliation, AI-use log and client disclosure"
+        ],
+        [
+          "Talent",
+          "Generalists, up-or-out",
+          "Sector specialists, AI and data engineers, and translators between the two; a redesigned apprenticeship"
+        ],
+        [
+          "Delivery",
+          "Recommend and exit",
+          "Build, run and transfer; agents deployed inside client workflows"
+        ],
+        [
+          "Selling",
+          "Relationships and RFP responses",
+          "Relationships plus working demos and paid pilots with agreed metrics"
+        ],
+        [
+          "Governance",
+          "Informal",
+          "Written AI policy, client-data segregation, compliance with national data laws (e.g. India's DPDP)"
+        ]
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Five operating rules"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Every client-facing claim has a named human owner. AI drafts; people sign. This is the cheapest defence against a repeat of the Deloitte case.",
+        "Fix the apprenticeship before cutting juniors. If AI does the grunt work, juniors must learn judgment another way — verification, client exposure and structured case reviews — or the firm has no managers in 2032.",
+        "Measure productivity in client outcomes, not internal hours saved. Time savings handed to the client as lower fees only protect market share; they do not build the business.",
+        "Price the risk you take on. Use outcome fees only where your contribution can be measured and you control enough of the levers. Elsewhere, use fixed fees with a defined scope.",
+        "Choose a lane. Large firms win on scale and alliances. Mid-size and boutique firms win on sector depth, speed and implementation in markets the giants serve poorly — GCC mid-market, Indian capability centres and US companies under $100m in revenue."
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "What this means for mid-size and boutique firms"
+    },
+    {
+      "type": "p",
+      "text": "The AI production layer is now cheap. A small firm can produce research and analysis that once needed a much larger team. Three things stay hard to copy: sector knowledge, trusted client access and the ability to implement. MIT found that buying from specialised vendors and partnering succeeded about 67% of the time, against roughly a third of that rate for internal builds (Fortune)."
+    },
+    {
+      "type": "callout",
+      "text": "Buy or license the AI layer; do not build it. Invest instead in sector depth, client access and delivery capacity — the three things AI does not commoditise."
+    },
+    {
+      "type": "h2",
+      "text": "Three phases, two gates, roughly three years"
+    },
+    {
+      "type": "p",
+      "text": "Do not move to the next phase until the previous one has passed its gate: governance before productisation, and proof before repricing. Skipping the gates is how firms end up refunding clients."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "n": "1",
+          "title": "Experiment, then govern — Gate: governance",
+          "text": "A written AI policy and a verification step; licensed AI tools for all staff; a clean, searchable knowledge base of firm IP."
+        },
+        {
+          "n": "2",
+          "title": "Platform, then productise — Gate: proof",
+          "text": "Turn repeat work into AI-assisted assets; launch implementation offers; redesign the apprenticeship so juniors still learn judgment."
+        },
+        {
+          "n": "3",
+          "title": "Reprice",
+          "text": "Outcome-linked fees where impact can be measured; subscriptions for tools; a senior-heavy team shape."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Where this view could be wrong"
+    },
+    {
+      "type": "list",
+      "items": [
+        "AI may expand demand rather than shrink it. Accenture's CEO calls AI expansionary, and its generative AI bookings rose from $3bn to $5.1bn in a year (Irish Times). If clients' AI programmes keep failing, they will need more outside help, not less.",
+        "Outcome pricing may destroy margin. Risk transfers to the firm, and outcomes are hard to attribute; a Forbes column in January 2026 called it the most expensive myth in enterprise AI (WebProNews). Firms can overcommit.",
+        "Thinning the pyramid may backfire. If firms cut juniors faster than they redesign training, quality falls within a decade.",
+        "Liability fear may favour big brands. After high-profile AI errors, risk-averse buyers, especially governments, may pay more for a big name and insurance rather than less for a lean boutique.",
+        "The evidence is still early. Much of the data comes from firms selling AI services, and the core experiment used 2023 models. Re-test these conclusions every 6 to 12 months."
+      ]
+    },
+    {
+      "type": "callout",
+      "text": "The same gates apply to us: governance before productisation, proof before repricing. Advise, then Build, then Run."
+    },
+    {
+      "type": "h2",
+      "text": "How this brief was verified"
+    },
+    {
+      "type": "p",
+      "text": "Every figure was checked against its cited source on 2 December 2026. Where a company's own statement and press coverage differ, the company's statement is used. For example, BCG's release reports AI- and tech-focused services at over 40% of 2025 revenue, while some coverage reported AI work at 25% of revenue. Market forecasts are projections by the named analysts, not reported results. Statements framed as recommendations or expectations are the author's view."
+    },
+    {
+      "type": "source",
+      "text": "Sources include: Fortune; Entrepreneur; Irish Times / FT; Revelio Labs; HBR via EBSCO; Business Insider via Yahoo; BCG press release; California Management Review; McKinsey; Stanford Digital Economy Lab; HBS Working Knowledge; CFO Dive; Bloomberg Law; Computing (MIT NANDA); Gartner; City AM; Source Global Research; Management Consulted; Enterprise AM; Consultancy-me; AGBI; Middle East Eye; Mordor Intelligence; TechRepublic; ORF; PIB (DPDP Rules 2025); WebProNews; Slashdot / FT; Entrepreneur India; Reuters via Yahoo; Business Insider via AOL."
+    }
+  ]
+},
+
 /* ============ RESEARCH: INVESTOR BEHAVIOUR BRIEF (full) ============ */
 {
   "id": "investor-behaviour-brief-2026",
+  "download": "/assets/research/investor-behaviour-brief-2026.html",
   "kind": "Article",
   "category": "Industry Trends",
   "title": "Investor Behaviour Brief, H1 2026: what investors check and where capital is moving",
@@ -610,6 +1170,7 @@ window.ADVIZO_INSIGHTS = [
 /* ============ RESEARCH: AI AGENT GOVERNANCE (full) ============ */
 {
   "id": "ai-agent-governance-2026",
+  "download": "/assets/research/ai-agent-governance-2026.html",
   "kind": "Article",
   "category": "Industry Trends",
   "title": "AI Agent Governance and Containment: a cross-jurisdiction map for the GCC, US and India",

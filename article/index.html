@@ -16,6 +16,7 @@
   .art-table tbody tr:nth-child(even){ background:var(--paper-2); }
   .art-table td:first-child{ color:var(--ink); font-weight:500; }
   .art-source{ font-size:.82rem; color:var(--ink-soft); margin:.2rem 0 1.6rem; font-style:italic; }
+  .art-download{ display:inline-flex; margin-top:20px; }
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BK64XNJ0NB"></script>
@@ -105,6 +106,7 @@
         '<h1 class="art-title">'+a.title+'</h1>'+
         '<p class="art-dek">'+a.dek+'</p>'+
         '<div class="art-byline"><span class="art-av">CA</span><div><strong>Consult Advizo</strong><span>Strategic advisory · India · GCC · USA</span></div></div>'+
+        (a.download ? '<a class="btn btn-ghost art-download" href="'+a.download+'" download>Download the full document <span class="arr">↓</span></a>' : '')+
       '</div>'+
     '</div>'+
     (a.metric ? '<div class="wrap"><div class="art-metric-bar"><span class="art-metric-label">Headline outcome</span><span class="art-metric-v">'+a.metric+'</span></div></div>' : '')+

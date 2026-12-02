@@ -104,8 +104,8 @@
 (function(){
   var DATA = window.ADVIZO_INSIGHTS || [];
 
-  // Featured = first case study
-  var feat = DATA.find(function(x){return x.kind==='Case study';}) || DATA[0];
+  // Featured = explicitly flagged item, else first case study
+  var feat = DATA.find(function(x){return x.featured;}) || DATA.find(function(x){return x.kind==='Case study';}) || DATA[0];
   if(feat){
     document.getElementById('featuredSlot').innerHTML =
       '<a class="feature-case" href="/article/?id='+feat.id+'">'+
@@ -114,7 +114,7 @@
           '<div class="art-meta-top"><span class="chip">Featured '+feat.kind.toLowerCase()+'</span><span class="chip chip-ghost">'+feat.category+'</span></div>'+
           '<h2 class="h2 balance" style="margin:.6rem 0 .8rem">'+feat.title+'</h2>'+
           '<p class="muted pretty">'+feat.dek+'</p>'+
-          '<span class="link-arr">Read the case study <span class="arr">→</span></span>'+
+          '<span class="link-arr">Read the '+(feat.kind==='Case study'?'case study':'article')+' <span class="arr">→</span></span>'+
         '</div>'+
       '</a>';
   }
