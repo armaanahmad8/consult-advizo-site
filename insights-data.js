@@ -1177,7 +1177,7 @@ window.ADVIZO_INSIGHTS = [
   "dek": "Where autonomous-agent deployment is actually constrained across healthcare, education and retail — the regulation, the containment tooling that has shipped, the control-gap case that now defines the standard of care, and where the real consultancy opportunity sits. A September 2026 research note.",
   "readTime": "16 min read",
   "metric": "GCC · USA · India · Sept 2026",
-  "note": "Prepared by Consult Advizo (Aortic Innovations Pvt. Ltd.). Regulatory dates are as of early September 2026. This note is a research synthesis for strategic discussion and is not legal advice. Primary sources: regulator publications (CPPA, Colorado AG, SDAIA, SFDA, DoH Abu Dhabi, DHA, MeitY, CDSCO, ICMR, EU AI Office), official lab publications (OpenAI, Anthropic, Hugging Face, METR and Redwood Research) and vendor documentation.",
+  "note": "Prepared by Consult Advizo, a brand of Aortic Innovations Private Limited. Regulatory dates are as of early September 2026. This note is a research synthesis for strategic discussion and is not legal advice. Primary sources: regulator publications (CPPA, Colorado AG, SDAIA, SFDA, DoH Abu Dhabi, DHA, MeitY, CDSCO, ICMR, EU AI Office), official lab publications (OpenAI, Anthropic, Hugging Face, METR and Redwood Research) and vendor documentation.",
   "body": [
     {
       "type": "p",

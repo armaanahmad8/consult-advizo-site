@@ -137,7 +137,7 @@
           </div>
         </div>
         <div class="foot-bottom">
-          <span>© ${new Date().getFullYear()} Consult Advizo — A registered Private Limited consulting firm.</span>
+          <span>© ${new Date().getFullYear()} Aortic Innovations Private Limited. Consult Advizo is a brand of Aortic Innovations Private Limited.</span>
           <span style="display:flex; gap:22px">
             <a href="/privacy/">Privacy</a><a href="/terms/">Terms</a>
           </span>
