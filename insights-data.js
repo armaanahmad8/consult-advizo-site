@@ -4,6 +4,531 @@
    ========================================================================= */
 window.ADVIZO_INSIGHTS = [
 
+/* ============ RESEARCH: GCC INVESTOR BEHAVIOUR 2026 ============ */
+{
+  "id": "gcc-investor-behaviour-2026",
+  "featured": true,
+  "kind": "Article",
+  "category": "Industry Trends",
+  "title": "Capital under fire: investor behaviour in the GCC, 2026",
+  "dek": "How the Iran war reshaped money flowing into Saudi Arabia and the UAE, how Gulf capital is moving abroad, and what the region looks like once the war ends. A strategic intelligence brief, public sources to 12 December 2026.",
+  "readTime": "16 min read",
+  "metric": "GCC · KSA · UAE · 2026",
+  "download": "/assets/research/gcc-investor-behaviour-2026.pdf",
+  "note": "Prepared by Armaan Ahmad, Co-Founder and CEO, Consult Advizo. Figures are from public sources as of 12 December 2026. Scenario tables, the recovery sequence and the “So what” assessments are Consult Advizo's own view, not forecasts from any cited source. This brief is for information only and is not investment, legal or financial advice.",
+  "body": [
+    {
+      "type": "p",
+      "lead": true,
+      "text": "Foreign investors have delayed and repriced their GCC exposure in 2026 rather than leaving. Gulf sovereign investors, meanwhile, are still dealmaking at near-record pace — but Saudi Arabia is turning its capital inward while Abu Dhabi leans further out. There is no post-war yet: the conflict that began on 28 February 2026 is in a stalled no-war, no-peace phase, and the Strait of Hormuz is still effectively closed."
+    },
+    {
+      "type": "stat",
+      "items": [
+        {
+          "n": "−18%",
+          "label": "Saudi FDI quarter on quarter in Q2 2026, to SAR 22.3bn — though investment licences more than doubled in Q3"
+        },
+        {
+          "n": "$102bn",
+          "label": "committed by Gulf sovereign funds in the first nine months of 2026, about 40 percent of global sovereign dealmaking"
+        },
+        {
+          "n": "20%",
+          "label": "PIF cap on international assets under its 2026-30 strategy, down from 30 percent"
+        },
+        {
+          "n": "+7.9% / +7.7%",
+          "label": "IMF 2027 rebound for Saudi Arabia and the UAE, assuming Hormuz starts reopening in March 2027"
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Executive summary"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Saudi Arabia (priority market): direct investment slowed but did not collapse. FDI fell 18% quarter on quarter in Q2 2026 to SAR 22.3bn, yet investment licences more than doubled year on year in Q3. Portfolio money held up better — the Tadawul was the only Gulf exchange where net foreign buying rose in Q2.",
+        "Saudi-specific shock: a double hit — the Hormuz closure and renewed Houthi attacks from July, including strikes on Riyadh's airport in October that killed 18 people in one week and shook the capital's safe-haven image.",
+        "UAE: the investment minister calls 2026 a correction after four record FDI years. No planned FDI was cancelled, but deployment was postponed and some ticket sizes cut. In Kearney's survey of investor intent, the UAE still ranks first in the Gulf.",
+        "Sectors still attracting foreign money: AI and data centres, energy and Hormuz-bypass infrastructure, defence localisation, mining and industrial manufacturing, and sovereign debt. Hardest hit: inbound tourism, luxury real estate, entertainment, sports and giga-projects.",
+        "GCC investors abroad: Gulf sovereign funds committed about $102bn in the first nine months of 2026, roughly 40% of global sovereign dealmaking. Abu Dhabi's three main funds accounted for about $49bn of that, against $14bn for Saudi Arabia's PIF, which has capped foreign assets at 20% of its portfolio.",
+        "When the war ends: the IMF expects a sharp 2027 rebound (Saudi Arabia +7.9%, UAE +7.7%), but only on the assumption that Hormuz starts reopening in March 2027. Even then, output stays below the pre-war path, and investors will pay a lasting premium for resilience.",
+        "Bottom line for Saudi Arabia: the IMF expects both economies to rebound by similar amounts in 2027. The UAE has the stronger near-term sentiment; in this brief's assessment, the gap reflects security perception more than economic fundamentals."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The crisis and its three phases"
+    },
+    {
+      "type": "p",
+      "text": "The crisis is the US-Israel war on Iran, which began on 28 February 2026. Iran responded by striking Gulf states and effectively closing the Strait of Hormuz. This brief uses three phases: pre-war (2025 to 27 February 2026), wartime (28 February 2026 to 12 December 2026, the current situation), and post-war (scenarios for after a durable settlement — none exists yet)."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Date (2026)",
+        "Event",
+        "Why investors cared"
+      ],
+      "rows": [
+        [
+          "1 Dec",
+          "Qatar says efforts to revive US-Iran talks continue after months of deadlock",
+          "No end date for the war"
+        ],
+        [
+          "6-11 Oct",
+          "Houthi strikes on Riyadh's King Khalid airport; 18 killed across the week",
+          "Hit Riyadh's safe-haven image directly"
+        ],
+        [
+          "Jul",
+          "Saudi-Houthi hostilities resume",
+          "Opened a second front against Saudi Arabia"
+        ],
+        [
+          "Jun",
+          "Qatar- and Pakistan-brokered ceasefire unravels within weeks over Hormuz",
+          "Second false dawn"
+        ],
+        [
+          "15 Apr",
+          "PIF approves its 2026-30 strategy: 80% domestic, 20% international",
+          "Saudi capital turns inward"
+        ],
+        [
+          "Apr",
+          "First ceasefire; Hormuz briefly reopens, then shuts again",
+          "First false dawn"
+        ],
+        [
+          "Mar",
+          "Dubai and Abu Dhabi markets lose about $120bn in five weeks",
+          "Peak of investor panic"
+        ],
+        [
+          "28 Feb",
+          "War begins; Iran effectively closes the Strait of Hormuz",
+          "Start of the wartime phase"
+        ],
+        [
+          "1 Feb",
+          "Tadawul opens to all foreign investors",
+          "Key pre-war reform"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Where things stand: Iran still controls which ships pass through Hormuz and has set seven conditions for a ceasefire and reopening, and says the strait will never return to its pre-war status. Any post-war scenario therefore has to assume a new, more restricted normal for Hormuz, not a return to 2025."
+    },
+    {
+      "type": "h2",
+      "text": "Inbound investment before the war"
+    },
+    {
+      "type": "p",
+      "text": "The GCC went into 2026 at a cyclical peak, with Gulf growth forecast at 4.5% (UAE 5%, Saudi Arabia 4%), well above the 3.1% expected for the world."
+    },
+    {
+      "type": "h3",
+      "text": "Saudi Arabia"
+    },
+    {
+      "type": "list",
+      "items": [
+        "FDI at a record, but still short of target: inflows rose 33.5% to SAR 159.1bn in 2025, with construction the largest sector at 21.7%. Even so, inflows were less than half of the $100bn-a-year target for 2030.",
+        "Capital markets opening: the Tadawul opened to all foreign investors on 1 February 2026; foreigners bought a net SAR 5bn in January, the most since 2022.",
+        "Strong debt demand: the January $11.5bn sovereign bond drew $31bn of orders.",
+        "Vision 2030 was already being resized: NEOM was scaled back in January and PIF was planning a 15% capex cut before the war. The war accelerated a retreat from giga-projects; it did not start it."
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "UAE"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Record FDI four years running: the UAE drew about $48bn in 2025, ninth in the world, and ranked second globally for newly announced greenfield projects.",
+        "Property boom: Dubai recorded 270,000+ real-estate transactions worth AED 917bn in 2025, up 20%."
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Region-wide"
+    },
+    {
+      "type": "p",
+      "text": "Middle East completed M&A rose 33% to 635 deals in 2025, and inbound deals rose from 182 to 238 — the first real recovery in foreign interest since 2023. Saudi Arabia, the UAE and Qatar announced about $120bn of AI investments in 2025, more than 5% of their GDP. The pre-war pitch to foreign investors was growth, stability and scale. The war broke the second of those."
+    },
+    {
+      "type": "h2",
+      "text": "Inbound investment during the war"
+    },
+    {
+      "type": "p",
+      "text": "Investors split along the type of capital. Portfolio money (stocks and bonds) fled briefly and came back to Saudi Arabia. Direct investment (FDI) slowed and is waiting for a settlement. Tourism and luxury-property money stayed away."
+    },
+    {
+      "type": "h3",
+      "text": "Saudi Arabia"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Economy: the government expects GDP to shrink 3.6% in 2026, the steepest fall since the pandemic, with a $51bn budget shortfall; non-oil activity still grew 1.9% in Q3. Oil output fell to 6.2m barrels a day in August, with crude rerouted to the Red Sea.",
+        "Equities: a sharp exit, then a return. Foreign institutions sold a net SAR 5.8bn in the first five trading days after the strikes, but by Q2 they were back with $1.6bn of net buying — the only Gulf market where net foreign buying rose.",
+        "Debt: still in demand. A $3.25bn sukuk in September was five times oversubscribed, and JPMorgan plans to add Saudi local-currency bonds to its emerging-market index in early 2027.",
+        "FDI: down, but not cancelled. FDI fell 18% quarter on quarter in Q2 to SAR 22.3bn ($5.95bn), while investment licences more than doubled year on year in Q3 to 9,851.",
+        "Venture capital: still active — 72 VC deals in H1, 34% of all MENA deals.",
+        "Tourism and events: the clearest retreat. Inbound arrivals fell 13% in Q1 to 8.3m, hotels cut rates about 11%, and the Jeddah F1 race and the Future Investment Initiative conference were cancelled.",
+        "The offset: Saudi Arabia weathered the shock better than most Gulf states thanks to the 7m b/d East-West pipeline, prudent fiscal policy and about $1.6tn of foreign financial assets."
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "UAE"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Economy: the IMF projects a 3.9% contraction in 2026, against 5% growth expected before the war. Real GDP still grew 0.4% in H1, and non-oil foreign trade rose 13.1% to about AED 1.9tn.",
+        "FDI: paused. The four-year run of record FDI will not continue; the minister called 2026 a correction. No planned investment was cancelled, but investors are waiting, delaying and sometimes cutting amounts — uncertainty changed when they deploy, not whether.",
+        "Real estate: two markets. Foreign transaction value still rose 26% year on year in Q1, but monthly sales from March to September ran 26% below the January-February average, and homes above AED 10m fell 54% quarter on quarter in Q2.",
+        "Policy response: more openness — opening new sectors (mainly infrastructure) to foreign investors and building pipelines and ports to bypass Hormuz. The message: treat the UAE as a partner, not just a source of capital."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Region-wide, MENA M&A fell 74% year on year in Q1 to $18.8bn, then stabilised: H1 inbound investment reached $12.3bn, up 167% on H2 2025, with Saudi Arabia and the UAE together about 65% of regional deal volume."
+    },
+    {
+      "type": "h2",
+      "text": "Where foreign investors are still putting money, by sector"
+    },
+    {
+      "type": "p",
+      "text": "Foreign capital has moved from growth-and-lifestyle sectors to resilience-and-strategic ones. In a September 2026 Kearney survey of 100 senior executives, technology overtook oil and gas as the top GCC opportunity: AI and digital led at 36%, oil, gas and petrochemicals at 31%, software and IT at 30%, and fintech at 27%. Separately, 79% said regional instability affects their willingness to invest."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Sector",
+        "Pre-war (2025-Feb 2026)",
+        "Wartime: Saudi Arabia",
+        "Wartime: UAE",
+        "Direction"
+      ],
+      "rows": [
+        [
+          "AI and data centres",
+          "Gulf-wide AI pledges of about $120bn in 2025",
+          "Data-centre capacity reached 467 MW in Q1; Humain plans a 1.7 GW build and is raising outside capital; sites being hardened",
+          "Build-out continuing, though data centres have become targets",
+          "Up — the top sector for foreign investors"
+        ],
+        [
+          "Energy and Hormuz-bypass infrastructure",
+          "Steady oil and gas deals",
+          "East-West pipeline running at about 7m b/d, up from about 2m; energy localisation now framed as national security",
+          "New 360km pipeline to Fujairah due 2027; Japan to help finance Saudi-UAE pipeline expansion",
+          "Strongly up — new projects created by the war"
+        ],
+        [
+          "Defence and security",
+          "Saudi localisation at 19.35% in 2024, target 50%",
+          "Little wartime deal data; spending expected to shift toward local production",
+          "Not covered here",
+          "Up in policy priority, mainly via local joint ventures"
+        ],
+        [
+          "Mining and industrial manufacturing",
+          "Mining licences up 220% in 2025",
+          "SAR 150bn of industrial and mining deals signed in December; PIF stake in a $10bn aluminium project",
+          "Not a major theme",
+          "Up, Saudi-specific"
+        ],
+        [
+          "Listed equities",
+          "Tadawul opened 1 Feb",
+          "Brief sell-off, then the only Gulf market with rising net foreign buying in Q2",
+          "Dubai and Abu Dhabi lost about $120bn in five weeks",
+          "Recovered in Saudi Arabia, weaker in the UAE"
+        ],
+        [
+          "Sovereign and corporate debt",
+          "$11.5bn January bond, 2.7x covered",
+          "September sukuk 5x covered; JPMorgan index entry planned for early 2027",
+          "Not covered here",
+          "Up — wartime deficits mean more supply, and demand has held"
+        ],
+        [
+          "Financial-services M&A",
+          "Largest deal sector by volume",
+          "Middle East financial-services deals fell from 75 to 53 in H1",
+          "Same regional trend",
+          "Down"
+        ],
+        [
+          "Residential real estate",
+          "Dubai record of AED 917bn in 2025",
+          "Not a major foreign channel",
+          "Mid-market resilient; homes above AED 10m down 54% in Q2",
+          "Mixed — mid-market holding, luxury down"
+        ],
+        [
+          "Tourism, hospitality and aviation",
+          "Saudi inbound visitor spending a record of about SAR 160bn in 2025",
+          "Inbound arrivals down 13% in Q1; room rates down about 11%; domestic demand filling hotels",
+          "Hotels discounting to residents",
+          "Down sharply — hardest hit"
+        ],
+        [
+          "Entertainment, sports and giga-projects",
+          "Already being resized pre-war",
+          "Jeddah F1 and the FII conference cancelled; five planned 2034 World Cup stadiums scrapped",
+          "Not covered here",
+          "Down — largely a policy retreat"
+        ],
+        [
+          "Construction",
+          "Largest FDI sector in Saudi Arabia (21.7% of 2025 inflows)",
+          "Still among the leading sectors for new investment licences in Q3",
+          "Infrastructure projects opening to foreign investors",
+          "Shifting from giga-projects to logistics and utilities"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Near-term intent by country (Kearney, September 2026): the UAE at 71%, Saudi Arabia at 57% and Qatar at 51% report a high likelihood of investing in the next 12 months. Including medium likelihood, Saudi Arabia leads with 90% against 87% for the UAE. Read together: investors still want Saudi exposure, but fewer are ready to commit now."
+    },
+    {
+      "type": "callout",
+      "text": "So what for operators: foreign capital is still entering Saudi Arabia, but through strategic sectors — AI infrastructure, energy logistics, mining, industrial localisation and debt. A Saudi entry case built on localisation and resilience is easier to fund in 2026 than one built on tourism, lifestyle or events."
+    },
+    {
+      "type": "h2",
+      "text": "How GCC investors are investing in the world"
+    },
+    {
+      "type": "p",
+      "text": "Gulf sovereign capital did not retreat from global markets in 2026; it became more selective, and Saudi Arabia and the UAE moved in opposite directions. Middle East sovereign investors committed $102bn across 245 deals in January to September, about 40% of global sovereign dealmaking — a pace that reaches about $136bn for the full year, the second-highest on record. Three Abu Dhabi funds deployed $49.2bn against PIF's $14.0bn (3.5x)."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Sovereign fund",
+        "Deal value, Jan-Sep 2026"
+      ],
+      "rows": [
+        [
+          "Mubadala (UAE)",
+          "$26.2bn — the largest Gulf sovereign dealmaker"
+        ],
+        [
+          "PIF (Saudi Arabia)",
+          "$14.0bn"
+        ],
+        [
+          "ADIA (UAE)",
+          "$12.2bn"
+        ],
+        [
+          "L'imad (UAE)",
+          "$10.8bn"
+        ],
+        [
+          "QIA (Qatar)",
+          "$10.3bn"
+        ]
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Saudi Arabia: bringing capital home"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Formal shift inward: PIF's 2026-30 strategy caps international assets at 20% of the portfolio, down from 30%. One unofficial estimate puts the reallocation at about $92bn, the largest in PIF's history.",
+        "Repatriation: Saudi investors sold close to $23bn of foreign equity and investments in Q1 2026.",
+        "Selective exits: PIF reportedly dropped a $5bn LIV Golf commitment and a $200m Metropolitan Opera partnership.",
+        "Strategic bets continue in the US, its largest destination: PIF completed the $55bn Electronic Arts take-private in August and put $10bn into the Paramount-Warner Bros. Discovery merger; its US holdings tripled to $38.9bn."
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "UAE: leaning in"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Mubadala was the largest Gulf sovereign dealmaker in Jan-Sep 2026, with $26.2bn.",
+        "L'imad, Abu Dhabi's newest fund (about $300bn after absorbing ADQ in January), ranked fourth with $10.8bn and joined ADNOC, BlackRock's GIP and Temasek in a $30bn infrastructure fund for the Gulf and Central Asia.",
+        "AI as industrial policy: Mubadala-linked MGX backed OpenAI, Anthropic and Databricks rounds, and is in a group in talks to buy Stack's Asia-Pacific data centres for up to $25bn."
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Theme",
+        "What changed in 2026",
+        "Example"
+      ],
+      "rows": [
+        [
+          "AI and digital infrastructure",
+          "Accelerating; Gulf sovereigns made about 63% of global sovereign AI spending in 2020-25",
+          "MGX in OpenAI and Anthropic; Stack APAC bid"
+        ],
+        [
+          "Redundancy infrastructure",
+          "Overseas power, telecoms, ports and transport now valued for alternative supply routes, not just returns",
+          "Qatari-backed $7bn Syria power programme; STC's $800m Silklink project"
+        ],
+        [
+          "Media and gaming",
+          "Large one-off strategic deals",
+          "PIF, L'imad and QIA: $24bn into Paramount-WBD"
+        ],
+        [
+          "Regional reconstruction",
+          "Strong interest, little money deployed",
+          "Syria: about $28bn of Gulf MoUs since mid-2025, mostly not at financial close"
+        ],
+        [
+          "India and Asia",
+          "Partial recovery",
+          "$1.7bn into India in H1 2026, the best half since 2024, but only 3.1% of Gulf sovereign deployment"
+        ],
+        [
+          "Real estate, entertainment, sports, US Treasuries",
+          "Retreating",
+          "BlackRock estimates $50-100bn redirected home in the near term"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "text": "So what for operators: the record for Gulf sovereign deployment is an Abu Dhabi story. Anyone raising from Saudi sovereign or quasi-sovereign sources should plan around PIF's 20% international cap and its preference for domestic ecosystems, and position offers as building capability inside the Kingdom."
+    },
+    {
+      "type": "h2",
+      "text": "After the war: what the Middle East would look like"
+    },
+    {
+      "type": "p",
+      "text": "A settlement would bring a sharp rebound, but not a return to the pre-war Gulf. The IMF projects 2027 growth of 7.9% for Saudi Arabia and 7.7% for the UAE, after contractions in 2026 — but those numbers assume Hormuz starts reopening in March 2027 and shipping is broadly back to normal by October 2027. The IMF warns output will stay below the pre-war path, and BlackRock calls the war a structural inflection point rather than a transitory disruption. The three scenarios and the recovery order below are this brief's own assessment, not forecasts from a cited source."
+    },
+    {
+      "type": "table",
+      "head": [
+        "",
+        "A. Negotiated reopening (IMF base case)",
+        "B. Frozen conflict",
+        "C. Re-escalation"
+      ],
+      "rows": [
+        [
+          "What it looks like",
+          "US-Iran deal; Hormuz reopens under new rules from H1 2027; Houthi front calms",
+          "Talks stall; intermittent tanker attacks; periodic Houthi strikes on Saudi Arabia",
+          "Renewed strikes on Gulf infrastructure, airports and data centres"
+        ],
+        [
+          "Foreign investors in Saudi Arabia",
+          "Delayed FDI deploys in 2027; equities and debt re-rate first; JPMorgan index entry adds bond inflows",
+          "FDI stays around current levels; portfolio money keeps coming for yield; executives avoid relocating to Riyadh",
+          "FDI freezes; another equity sell-off like early March; debt still finds buyers at higher spreads"
+        ],
+        [
+          "Foreign investors in the UAE",
+          "Fastest snap-back in the region: property, tourism, regional HQs",
+          "Mid-market holds; luxury and tourism stay soft",
+          "Sharpest hit to property and aviation, given exposure to sentiment"
+        ],
+        [
+          "GCC money abroad",
+          "PIF stays at about 20% abroad; Abu Dhabi keeps leading; Syria reconstruction MoUs start reaching close",
+          "More home bias; more redundancy infrastructure abroad",
+          "Repatriation to fund deficits and defence; asset sales possible"
+        ],
+        [
+          "Sectors that lead",
+          "Tourism recovery, real estate, consumer, aviation, plus continued AI and infrastructure",
+          "AI, bypass infrastructure, defence, mining, debt",
+          "Defence, food and water security, energy logistics"
+        ]
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "What changes permanently, whichever scenario plays out"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Resilience is priced in. Investors now judge the Gulf on whether it can keep operating when Hormuz shuts; Saudi Arabia and the UAE gained relative to Qatar, Kuwait and Bahrain because they can export around the strait. New bypass routes could carry an extra 3.8m b/d by end-2027 and 7.3m b/d by end-2028.",
+        "Diversification continues, on different terms — from scale to efficiency, from global integration to strategic resilience, from consumer activity to industrial and security priorities. PIF has moved from rapid growth to sustained value creation.",
+        "Local presence becomes the price of access: localisation is now a security policy, so foreign firms without a Saudi footprint will find it harder to win government work.",
+        "The UAE sells partnership, not just capital: foreign investors are expected to co-invest in UAE infrastructure rather than simply receive Emirati money.",
+        "Tourism recovers last: inbound arrivals to the GCC were projected to fall about 30% in 2026, and event organisers will need a long run of calm after the Riyadh airport strikes."
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Likely order of recovery after a settlement (this brief's assessment)"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Listed equities and sovereign debt — weeks.",
+        "Mid-market real estate and regional-HQ relocations — months, led by Dubai.",
+        "Delayed FDI in industry, logistics and infrastructure — two to four quarters, led by Saudi Arabia.",
+        "Luxury property and high-end tourism — a year or more.",
+        "Events, entertainment and giga-projects — back smaller than in pre-war plans."
+      ]
+    },
+    {
+      "type": "callout",
+      "text": "So what for operators: settlement timing is unknowable, so plans should work under all three scenarios. The common thread is resilience — local presence, supply-chain redundancy and hardened operations. Advisory value shifts from market-entry decks to operating capability on the ground."
+    },
+    {
+      "type": "h2",
+      "text": "Stress test: where the consensus could be wrong"
+    },
+    {
+      "type": "p",
+      "text": "The delayed-not-derailed story is the official line, and the evidence for it is weaker than it looks. Use these caveats before taking any number here to a client."
+    },
+    {
+      "type": "list",
+      "items": [
+        "The resilience story comes mostly from interested parties — no cancellations comes from the UAE investment ministry, and the investor surveys come from consultancies close to Gulf governments (the Kearney sample is only 100 executives). Hard flow data is weaker than the survey tone.",
+        "The IMF rebound depends on a date that has already slipped twice. Ceasefires in April and June both collapsed over Hormuz; if reopening slides past March 2027, the 2027 growth numbers move with it.",
+        "Saudi FDI figures are noisy: a new FDI methodology, and Luxembourg as the top 2025 source points to fund-routed capital, not necessarily new foreign businesses.",
+        "Investment licences are not investment: the rise shows intent and registrations, not capital deployed. Watch Q3 and Q4 FDI data before treating it as recovery.",
+        "UAE FDI figures conflict: 2025 is reported as $48.2bn (UNCTAD) and $38.3bn (UAE trade minister). Cite UNCTAD for cross-country comparisons.",
+        "Record Gulf outbound is not a Saudi story — it is driven by Abu Dhabi. For anyone raising from Saudi sovereign sources, the relevant signal is PIF's 20% cap, not the regional headline.",
+        "The PIF reallocation of about $92bn is an unofficial estimate; PIF published the 80/20 target, not a dollar figure.",
+        "Security risk is not priced the same for both countries: Saudi Arabia faces two fronts (Iran-linked disruption and the Houthis); the UAE faces one. That asymmetry may persist after a US-Iran deal.",
+        "Sovereign deal totals may include domestic deals: the Global SWF figures measure dealmaking by these funds, not strictly money sent abroad.",
+        "Scenarios and the recovery order are judgements, not forecasts from a cited source."
+      ]
+    },
+    {
+      "type": "source",
+      "text": "Sources opened for this brief (figures as of 12 December 2026) include: IMF; UNCTAD World Investment Report 2026; Kearney; PwC; Global SWF (via Fortune); BlackRock; Goldman Sachs; JPMorgan; Fortune; The National; Arab News; AGBI; Semafor; MEED; Khaleej Times; Gulf News; EnterpriseAM; Zawya; A and O Shearman; GASTAT; MCIT; ORF Middle East; Al Jazeera; Times of Israel; Middle East Eye; and other outlets numbered in the original document."
+    }
+  ]
+},
+
 /* ============ RESEARCH: AI & THE FUTURE OF MANAGEMENT CONSULTING ============ */
 {
   "id": "ai-future-management-consulting-2026",
