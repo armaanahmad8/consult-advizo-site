@@ -216,18 +216,18 @@ section{ position:relative; }
   padding:.42em .8em; border-radius:100px; }
 
 /* ---------- Reveal on scroll ---------- */
-.reveal{ opacity:0; transform:translateY(26px); transition:opacity .9s var(--ease), transform .9s var(--ease); }
+.reveal{ opacity:.6; transform:translateY(12px); transition:opacity .4s var(--ease), transform .4s var(--ease); }
 .reveal.in{ opacity:1; transform:none; }
-.reveal.d1{ transition-delay:.08s; } .reveal.d2{ transition-delay:.16s; }
-.reveal.d3{ transition-delay:.24s; } .reveal.d4{ transition-delay:.32s; } .reveal.d5{ transition-delay:.40s; }
-.reveal.d6{ transition-delay:.48s; } .reveal.d7{ transition-delay:.56s; }
+.reveal.d1{ transition-delay:.05s; } .reveal.d2{ transition-delay:.10s; }
+.reveal.d3{ transition-delay:.15s; } .reveal.d4{ transition-delay:.20s; } .reveal.d5{ transition-delay:.25s; }
+.reveal.d6{ transition-delay:.30s; } .reveal.d7{ transition-delay:.35s; }
 /* method steps slide in from the right, one by one
    (re-declare transition — .method-step's own 'transition:background' was clobbering transform/opacity) */
-.method-step.reveal{ transform:translateX(48px); transition:opacity .85s var(--ease), transform .85s var(--ease), background .4s; }
+.method-step.reveal{ opacity:.6; transform:translateX(28px); transition:opacity .45s var(--ease), transform .45s var(--ease), background .4s; }
 .method-step.reveal.in{ transform:none; }
 /* comparison rows drop in top-to-bottom (ticks & crosses cascade down)
    (.why-table prefix beats the '.why-row:not(.why-head){transition:background}' rule) */
-.why-table .why-row.reveal{ transform:translateY(-18px); transition:opacity .7s var(--ease), transform .7s var(--ease), background .25s; }
+.why-table .why-row.reveal{ opacity:.6; transform:translateY(-12px); transition:opacity .4s var(--ease), transform .4s var(--ease), background .25s; }
 .why-table .why-row.reveal.in{ transform:none; }
 /* make the "Large consulting firms" header column readable */
 .why-head .why-them{ color:#dde8e2; }
@@ -334,7 +334,9 @@ section{ position:relative; }
 @media(max-width:980px){
   .hero{ min-height:0; padding-top:120px; }
   .hero-grid{ grid-template-columns:1fr; gap:10px; }
-  .hero-scene, .hero-chart{ order:-1; }
+  /* headline + CTA first on mobile, chart after */
+  .hero-copy{ order:1; }
+  .hero-scene, .hero-chart{ order:2; }
   .hero-scroll{ display:none; }
 }
 
@@ -885,3 +887,37 @@ section{ position:relative; }
 .tier li strong{ color:var(--green); }
 .svc-block.flagship .tier li strong{ color:var(--gold-soft); }
 .tier li::before{ content:""; position:absolute; left:2px; top:.5em; width:8px; height:8px; background:var(--gold); clip-path:polygon(0 0,100% 50%,0 100%); }
+
+/* ---- Cookie consent banner ---- */
+.consent{ position:fixed; left:0; right:0; bottom:0; z-index:200; background:var(--green); color:#eaf3ee;
+  box-shadow:0 -8px 30px rgba(7,30,20,.22); transform:translateY(110%); transition:transform .3s var(--ease); }
+.consent.in{ transform:none; }
+.consent-inner{ max-width:1200px; margin:0 auto; padding:16px var(--gutter); display:flex; align-items:center;
+  justify-content:space-between; gap:18px 24px; flex-wrap:wrap; }
+.consent-inner p{ margin:0; font-size:.92rem; line-height:1.5; max-width:70ch; color:#d4e5db; }
+.consent-inner a{ color:var(--gold); text-decoration:underline; text-underline-offset:2px; }
+.consent-btns{ display:flex; gap:10px; flex:none; }
+.consent-btns .btn{ padding:.5em 1.1em; font-size:.86rem; }
+.consent-btns .btn-ghost{ color:#eaf3ee; border-color:rgba(255,255,255,.4); background:transparent; }
+.consent-btns .btn-ghost:hover{ border-color:#fff; background:rgba(255,255,255,.08); }
+@media(max-width:560px){ .consent-inner{ justify-content:stretch; } .consent-btns{ width:100%; } .consent-btns .btn{ flex:1; justify-content:center; } }
+
+/* ---- Client logo images (greyscale, full colour on hover) ---- */
+.client img{ height:30px; width:auto; object-fit:contain; filter:grayscale(1); opacity:.72; transition:filter .25s var(--ease), opacity .25s var(--ease); }
+.client:hover img{ filter:none; opacity:1; }
+
+/* ---- Form consent line + honeypot ---- */
+.cf-consent{ font-size:.82rem; color:var(--slate); margin:.6rem 0 0; line-height:1.5; }
+.cf-consent a{ color:var(--green); border-bottom:1px solid var(--line); }
+.cf-hp{ position:absolute !important; left:-9999px !important; width:1px; height:1px; overflow:hidden; }
+
+/* ---- Research-article blocks (shared, so static /insights/<id>/ pages inherit) ---- */
+.art-h3{ font-family:var(--serif); font-weight:500; font-size:1.28rem; line-height:1.3; letter-spacing:-.01em; margin:2.3rem 0 .3rem; color:var(--ink); }
+.art-table-wrap{ overflow-x:auto; margin:1.7rem 0 .6rem; border:1px solid var(--line); border-radius:12px; -webkit-overflow-scrolling:touch; }
+.art-table{ border-collapse:collapse; width:100%; min-width:560px; font-size:.92rem; line-height:1.5; }
+.art-table th{ background:var(--green); color:#fff; text-align:left; font-weight:600; font-family:var(--sans); font-size:.78rem; letter-spacing:.04em; text-transform:uppercase; padding:12px 14px; vertical-align:top; }
+.art-table td{ padding:11px 14px; border-top:1px solid var(--line); vertical-align:top; color:var(--ink-soft); }
+.art-table tbody tr:nth-child(even){ background:var(--paper-2); }
+.art-table td:first-child{ color:var(--ink); font-weight:500; }
+.art-source{ font-size:.82rem; color:var(--ink-soft); margin:.2rem 0 1.6rem; font-style:italic; }
+.art-download{ display:inline-flex; margin-top:20px; }

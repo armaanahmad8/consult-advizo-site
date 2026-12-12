@@ -6,14 +6,6 @@
 <title>Insights — Growth, Pricing and AI Notes | Consult Advizo</title>
 <meta name="description" content="Field notes on growth, pricing, operations, AI and cross-border expansion for mid-market companies — plus detailed client case studies.">
 <link rel="stylesheet" href="/advizo.css">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-BK64XNJ0NB"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-BK64XNJ0NB');
-</script>
 <link rel="canonical" href="https://consultadvizo.com/insights/">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -54,7 +46,7 @@
       <span class="testi-mark">“</span>
       <blockquote class="testi-q">In six months we recovered ₹38 lakhs in revenue without a single new client. The engagement fee paid for itself in the first quarter.</blockquote>
       <figcaption class="testi-by">
-        <span class="testi-meta">Director, Manufacturing MSME · Pune</span>
+        <span class="testi-meta">Director, manufacturing company · Pune</span>
         <span class="muted">₹6 Cr revenue · anonymised at client request</span>
       </figcaption>
     </figure>
@@ -108,7 +100,7 @@
   var feats = DATA.filter(function(x){return x.featured;});
   if(!feats.length){ var fb = DATA.find(function(x){return x.kind==='Case study';}) || DATA[0]; if(fb) feats=[fb]; }
   document.getElementById('featuredSlot').innerHTML = feats.map(function(feat, i){
-    return '<a class="feature-case" href="/article/?id='+feat.id+'"'+(i>0?' style="margin-top:28px"':'')+'>'+
+    return '<a class="feature-case" href="/insights/'+feat.id+'/"'+(i>0?' style="margin-top:28px"':'')+'>'+
         '<div class="fc-media">'+(feat.image?'<img class="fc-img" src="'+feat.image+'" alt="'+feat.title+'">':'<div class="ph" data-label="'+feat.category+'"></div>'+(feat.metric?'<span class="fc-badge">'+feat.metric+'</span>':''))+'</div>'+
         '<div class="fc-body">'+
           '<div class="art-meta-top"><span class="chip">Featured '+feat.kind.toLowerCase()+'</span><span class="chip chip-ghost">'+feat.category+'</span></div>'+
@@ -126,7 +118,7 @@
 
   var grid = document.getElementById('insGrid');
   function card(x){
-    return '<a class="ins-card" href="/article/?id='+x.id+'" data-cat="'+x.category+'">'+
+    return '<a class="ins-card" href="/insights/'+x.id+'/" data-cat="'+x.category+'">'+
       '<div class="ins-card-body">'+
         '<div class="ins-meta"><span class="chip'+(x.kind==='Case study'?'':' chip-ghost')+'">'+x.kind+'</span><span class="muted">'+(x.readTime||'')+'</span></div>'+
         '<h3 class="h3">'+x.title+'</h3>'+

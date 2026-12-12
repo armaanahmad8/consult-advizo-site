@@ -32,10 +32,11 @@
   /* ---- NAV ---- */
   function buildNav(){
     const MARKETS = [
+      { href:'/india/', label:'India' },
       { href:'/gcc/', label:'GCC' },
       { href:'/usa/', label:'USA' }
     ];
-    const inRegion = (here==='/gcc/' || here==='/usa/');
+    const inRegion = (here==='/india/' || here==='/gcc/' || here==='/usa/');
     const regionsDD = `<span class="nav-dd-wrap nav-regions"><span class="nav-dd-label${inRegion?' active':''}">Regions</span><button class="nav-caret" type="button" aria-label="Regions">▾</button><span class="nav-dd">${MARKETS.map(m=>`<a href="${m.href}">${m.label}</a>`).join('')}</span></span>`;
     const links = PAGES.map(p => {
       const a = `<a href="${p.href}" ${p.href===here?'class="active"':''}>${p.label}</a>`;
@@ -96,7 +97,7 @@
               <img src="/assets/advizo-logo-light.png" alt="Consult Advizo" class="brand-logo brand-logo-foot">
             </a>
             <p style="max-width:34ch; color:#a9bfb2; font-size:.96rem; line-height:1.6; margin:.4rem 0 1.4rem">
-              Big&nbsp;4-grade growth and AI consulting for companies the Big&nbsp;4 can't afford to serve.</p>
+              Operator-led growth and AI consulting. We don't consult. We operate.</p>
             <div style="display:flex; gap:10px; font-size:.82rem; letter-spacing:.12em; text-transform:uppercase; color:#86a193">
               <span>India</span><span style="color:var(--gold)">·</span><span>GCC</span><span style="color:var(--gold)">·</span><span>USA</span>
             </div>
@@ -109,12 +110,14 @@
               <li><a href="/services/#transformation">Transformation Programs</a></li>
               <li><a href="/services/#ai">AI &amp; Digital Implementation</a></li>
               <li><a href="/capital/">Advizo Capital — Exit advisory</a></li>
+              <li><a href="/audit/">Revenue Leakage Audit (free)</a></li>
             </ul>
           </div>
           <div class="foot-col">
             <h4>Firm</h4>
             <ul>
               <li><a href="/industries/">Industries</a></li>
+              <li><a href="/india/">Consult Advizo in India</a></li>
               <li><a href="/gcc/">Consult Advizo in Gulf</a></li>
               <li><a href="/usa/">Consult Advizo in USA</a></li>
               <li><a href="/about/">About &amp; Team</a></li>
@@ -184,7 +187,45 @@
         requestAnimationFrame(tick);
       });
     }, {threshold:.5});
-    nums.forEach(n=>io.observe(n));
+    // show the final value immediately so a counter is never stuck mid-count before it scrolls in
+    nums.forEach(function(n){
+      var to = parseFloat(n.dataset.count);
+      var dec = (to % 1 !== 0) ? 1 : 0;
+      n.textContent = (n.dataset.prefix||'') + to.toFixed(dec) + (n.dataset.suffix||'');
+      io.observe(n);
+    });
+  }
+
+  /* ---- Cookie consent + consent-gated Google Analytics ---- */
+  function initConsent(){
+    var KEY = 'ca-consent', GA = 'G-BK64XNJ0NB';
+    function loadGA(){
+      if(window.__caGA) return; window.__caGA = true;
+      var s = document.createElement('script'); s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA;
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){ dataLayer.push(arguments); };
+      gtag('js', new Date());
+      gtag('config', GA, { anonymize_ip:true });
+    }
+    var choice = null; try{ choice = localStorage.getItem(KEY); }catch(e){}
+    if(choice === 'granted'){ loadGA(); return; }
+    if(choice === 'denied'){ return; }
+    var bar = document.createElement('div');
+    bar.className = 'consent'; bar.setAttribute('role','dialog'); bar.setAttribute('aria-label','Cookie consent');
+    bar.innerHTML =
+      '<div class="consent-inner">'+
+        '<p>We use cookies for analytics to understand how this site is used. They load only if you accept. See our <a href="/privacy/">Privacy Policy</a>.</p>'+
+        '<div class="consent-btns">'+
+          '<button type="button" class="btn btn-ghost consent-decline">Decline</button>'+
+          '<button type="button" class="btn btn-primary consent-accept">Accept</button>'+
+        '</div>'+
+      '</div>';
+    document.body.appendChild(bar);
+    requestAnimationFrame(function(){ bar.classList.add('in'); });
+    bar.querySelector('.consent-accept').addEventListener('click', function(){ try{localStorage.setItem(KEY,'granted');}catch(e){} loadGA(); bar.classList.remove('in'); setTimeout(function(){bar.remove();},300); });
+    bar.querySelector('.consent-decline').addEventListener('click', function(){ try{localStorage.setItem(KEY,'denied');}catch(e){} bar.classList.remove('in'); setTimeout(function(){bar.remove();},300); });
   }
 
   /* ---- Hero "breakthrough" chart: JS-driven reveal + parallax ---- */
@@ -298,6 +339,7 @@
     initHero();
     initSpy();
     initAnchors();
+    initConsent();
     // handle deep-link to section on load
     if(location.hash){
       setTimeout(()=>{

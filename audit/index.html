@@ -4,16 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Free Revenue Leakage Audit — Consult Advizo</title>
-<meta name="description" content="Download the free MSME Revenue Leakage Audit — a 6-point self-audit to find the 18–25% of revenue most mid-market businesses can recover.">
+<meta name="description" content="Download the free Revenue Leakage Audit — a 6-point self-audit to find the 18–25% of revenue most growing businesses can recover.">
 <link rel="stylesheet" href="/advizo.css">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-BK64XNJ0NB"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-BK64XNJ0NB');
-</script>
 <link rel="canonical" href="https://consultadvizo.com/audit/">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -21,14 +13,14 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Consult Advizo">
 <meta property="og:title" content="Free Revenue Leakage Audit — Consult Advizo">
-<meta property="og:description" content="Download the free MSME Revenue Leakage Audit — a 6-point self-audit to find the 18–25% of revenue most mid-market businesses can recover.">
+<meta property="og:description" content="Download the free Revenue Leakage Audit — a 6-point self-audit to find the 18–25% of revenue most growing businesses can recover.">
 <meta property="og:url" content="https://consultadvizo.com/audit/">
 <meta property="og:image" content="https://consultadvizo.com/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Free Revenue Leakage Audit — Consult Advizo">
-<meta name="twitter:description" content="Download the free MSME Revenue Leakage Audit — a 6-point self-audit to find the 18–25% of revenue most mid-market businesses can recover.">
+<meta name="twitter:description" content="Download the free Revenue Leakage Audit — a 6-point self-audit to find the 18–25% of revenue most growing businesses can recover.">
 <meta name="twitter:image" content="https://consultadvizo.com/assets/og-image.jpg">
 </head>
 <body>
@@ -39,7 +31,7 @@
     <div class="contact-left">
       <span class="eyebrow reveal in">Free download</span>
       <h1 class="h1 balance reveal in d1" style="margin:.5rem 0 0">Where is your revenue leaking?</h1>
-      <p class="lede reveal in d2" style="margin-top:1.2rem; max-width:44ch">The average MSME in the &#8377;2&ndash;15&nbsp;Cr range has <strong>18&ndash;25% of revenue recoverable</strong> &mdash; before a single new client. This 6-point self-audit is exactly how our consultants find it.</p>
+      <p class="lede reveal in d2" style="margin-top:1.2rem; max-width:44ch">Most businesses in the &#8377;2&ndash;120&nbsp;Cr (about $250K&ndash;15M) range have <strong>18&ndash;25% of revenue recoverable</strong> &mdash; before a single new client. This 6-point self-audit is exactly how our consultants find it.</p>
 
       <ul class="contact-promises reveal in d3">
         <li><span class="cp-ico">&#10038;</span><div><strong>6 leakage categories</strong><span>pricing, scope creep, churn, sales gaps &amp; more</span></div></li>
@@ -54,8 +46,10 @@
       <form id="auditForm" class="contact-form" novalidate>
         <label>Full name<input type="text" name="name" required placeholder="Your name"></label>
         <label>Work email<input type="email" name="email" required placeholder="you@company.com"></label>
+        <div class="cf-hp"><label>Leave this field empty<input type="text" name="company_website" tabindex="-1" autocomplete="off"></label></div>
         <button class="btn btn-primary cf-submit" type="submit">Send me the audit <span class="arr">&rarr;</span></button>
         <p class="cf-fine">We&rsquo;ll occasionally email you practical growth ideas. Unsubscribe anytime.</p>
+        <p class="cf-consent">By submitting, you agree to our <a href="/privacy/">Privacy Policy</a>.</p>
       </form>
       <div class="cf-success" id="auditSuccess" hidden>
         <span class="cf-check">&#10003;</span>
@@ -70,7 +64,10 @@
 <script src="/advizo.js"></script>
 <script>
 (function(){
-  var SHEET_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxiFL4yxS3pq7q7FRwrDj8ht410I0O5LX2-cPdYfuc2JkgmqSa_r4LklhGaVD0WmG0CBQ/exec';
+  // See hand-off notes: to detect send failures and email every lead, switch FORM_MODE to 'json'
+  // and point FORM_ENDPOINT at a form backend (Formspree/Basin). The audit PDF is delivered either way.
+  var FORM_MODE = 'apps-script';
+  var FORM_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxiFL4yxS3pq7q7FRwrDj8ht410I0O5LX2-cPdYfuc2JkgmqSa_r4LklhGaVD0WmG0CBQ/exec';
   var PDF = '/assets/revenue-leakage-audit.pdf';
   var form = document.getElementById('auditForm');
   var success = document.getElementById('auditSuccess');
@@ -82,12 +79,15 @@
   }
   form.addEventListener('submit', function(e){
     e.preventDefault();
+    var hp = form.querySelector('[name="company_website"]'); if(hp && hp.value){ done(); return; } // honeypot
     if(!form.checkValidity()){ form.reportValidity(); return; }
     var data = new FormData(form);
+    data.delete('company_website');
     data.append('page', 'Lead Magnet — Revenue Leakage Audit');
     data.append('submittedAt', new Date().toISOString());
     if(btn){ btn.disabled = true; btn.textContent = 'Sending…'; }
-    fetch(SHEET_ENDPOINT, { method:'POST', mode:'no-cors', body:data }).then(done).catch(done);
+    var opts = FORM_MODE==='json' ? { method:'POST', headers:{ 'Accept':'application/json' }, body:data } : { method:'POST', mode:'no-cors', body:data };
+    fetch(FORM_ENDPOINT, opts).then(done).catch(done); // deliver the PDF regardless so the reader always gets it
   });
 })();
 </script>
